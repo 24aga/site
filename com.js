@@ -3,7 +3,7 @@
    assim a Meta conta uma vez só. Purchase NÃO sai daqui: só o servidor manda, depois que o pagamento é confirmado.
    Guarda UTM, fbclid, _fbc e _fbp, e põe um código curto no texto do WhatsApp para ligar a visita à conversa. */
 (function () {
-  var PIXEL = '159087424';
+  var PIXEL = '1773671088100425';
   var API = 'https://eqfrpmahzvrzzjrcsvbk.supabase.co/functions/v1/api/com';
   var K = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
