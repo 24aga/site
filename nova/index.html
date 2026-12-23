@@ -117,11 +117,44 @@ details p{margin:10px 0 0;color:#444}
 footer{background:var(--k);color:#9a9a9a;font-size:13.5px;padding:36px 0;border-top:3px solid var(--r)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;border-radius:999px;padding:14px 18px;font-weight:700;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:15px}
+/* painel por dentro */
+.pv{display:grid;grid-template-columns:1fr 360px;gap:40px;align-items:center;margin-top:26px}
+.pv-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pv-tabs button,.pv-scr button{border:1.5px solid var(--l);background:#fff;border-radius:999px;padding:10px 16px;font:700 14px Inter;cursor:pointer;color:var(--k)}
+.pv-tabs button.on{background:var(--k);color:#fff;border-color:var(--k)}
+.pv-scr{display:grid;gap:10px}
+.pv-scr button{border-radius:16px;text-align:left;padding:14px 16px;font-weight:600;display:block;width:100%}
+.pv-scr button b{display:block;font-size:16px;margin-bottom:2px}.pv-scr button span{font-weight:400;color:var(--m);font-size:14px}
+.pv-scr button.on{border-color:var(--r);background:var(--p);box-shadow:0 8px 24px rgba(34,197,94,.18)}
+.phone{width:330px;margin:0 auto;border-radius:44px;background:#0A0A0A;padding:12px;box-shadow:0 30px 80px rgba(0,0,0,.35),inset 0 0 0 2px #222}
+.phone .sc{border-radius:34px;overflow:hidden;aspect-ratio:1/2;background:#0B0F0C;position:relative}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:opacity .35s}
+.pv-note{font-size:12px;color:var(--m);text-align:center;margin-top:10px}
+@media(max-width:860px){.pv{grid-template-columns:1fr}.phone{width:280px}}
+/* follow-up */
+.fu{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;margin-top:26px;align-items:start}
+.fu-list{display:grid;gap:10px}
+.fu-list div{background:#141414;border:1px solid #262626;border-radius:16px;padding:14px 16px;color:#cfcfcf;font-size:15px}
+.fu-list b{color:#fff}
+.calc{background:#fff;color:var(--k);border-radius:22px;padding:24px}
+.calc label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+.calc input[type=range]{width:100%;accent-color:#22C55E}
+.calc .val{float:right;font-weight:800}
+.calc .out{margin-top:18px;background:var(--p);border-radius:16px;padding:16px}
+.calc .out b{font:800 34px Montserrat;color:#0F6B35;display:block}
+.calc small{color:var(--m);font-size:12px}
+@media(max-width:860px){.fu{grid-template-columns:1fr}}
+/* tudo incluso */
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin-top:24px}
+.inc div{background:#fff;border:1px solid var(--l);border-radius:14px;padding:12px 14px;font-size:15px}
+.inc div::before{content:"✓";color:#0F6B35;font-weight:800;margin-right:8px}
+.incbar{margin-top:22px;background:var(--k);color:#fff;border-radius:20px;padding:20px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.incbar b{font:800 26px Montserrat}.incbar b i{font-style:normal;color:#4ADE80}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="#">24<i>AGÁ</i></a>
-  <nav><a href="#como">Como funciona</a><a href="#segmentos">Segmentos</a><a href="#preco">Preço</a><a href="#faq">Dúvidas</a><a class="btn red" href="#comprar">Quero a minha</a></nav></div></header>
+  <nav><a href="#painel">Veja por dentro</a><a href="#followup">Follow-up</a><a href="#como">Como funciona</a><a href="#segmentos">Segmentos</a><a href="#preco">Preço</a><a href="#faq">Dúvidas</a><a class="btn red" href="#comprar">Quero a minha</a></nav></div></header>
 
 <section class="hero" style="padding-top:72px"><div class="wrap">
   <div>
@@ -173,6 +206,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <h2>Feita para quem atende cliente pelo WhatsApp.</h2>
   <div class="segs" id="segs"></div>
   <div class="segbox" id="segbox"></div>
+</div></section>
+
+<section class="alt" id="painel"><div class="wrap">
+  <span class="eyebrow">Veja por dentro</span>
+  <h2>O painel que você vai usar, do jeito do seu negócio.</h2>
+  <p class="lead">Escolha o seu modelo e toque nas telas. É a plataforma de verdade, com uma empresa de exemplo.</p>
+  <div class="pv">
+    <div>
+      <div class="pv-tabs" id="pvTabs"></div>
+      <div class="pv-scr" id="pvScr"></div>
+    </div>
+    <div><div class="phone"><div class="sc"><img id="pvImg" alt="Tela da plataforma 24AGÁ" src="/demo/restaurante-conversas.jpg"></div></div><div class="pv-note">Empresa e clientes fictícios, para demonstração.</div></div>
+  </div>
+</div></section>
+
+<section class="dark" id="followup"><div class="wrap">
+  <span class="eyebrow">Follow-up automático</span>
+  <h2>O cliente que só perguntou o preço volta a ser chamado.</h2>
+  <p style="color:#bbb;font-size:17px;max-width:720px">A maioria das pessoas manda "quanto custa?" e some. Ninguém tem tempo de chamar uma por uma. A 24AGÁ chama, no tom da sua empresa, na hora certa, e para assim que o cliente responde ou pede para não receber.</p>
+  <div class="fu">
+    <div class="fu-list">
+      <div><b>Parou de responder?</b> Ela retoma a conversa em etapas que você escolhe (por exemplo, 2 horas e 1 dia depois).</div>
+      <div><b>Pedido ou carrinho pela metade?</b> Retoma em 30 minutos no restaurante e em 3 horas na loja.</div>
+      <div><b>Cliente sumido há meses?</b> Reativação com uma mensagem pessoal, chamando de volta.</div>
+      <div><b>Lista de espera:</b> abriu vaga ou chegou o produto, ela avisa quem estava esperando.</div>
+      <div><b>Retorno, aniversário e pós-atendimento:</b> lembrete de retorno por serviço, parabéns com convite e orientações depois do atendimento.</div>
+      <div><b>Lembrete e confirmação de horário</b> para reduzir faltas, e <b>pedido de avaliação</b> depois da compra.</div>
+      <div><b>Toda segunda</b> você recebe o resumo: quantos clientes voltaram e quanto isso trouxe.</div>
+    </div>
+    <div class="calc">
+      <div style="font:800 20px Montserrat">Quanto o follow-up pode trazer?</div>
+      <label>Pessoas que perguntam e somem por semana <span class="val" id="cA">15</span></label><input type="range" id="iA" min="2" max="100" value="15">
+      <label>Valor médio de uma venda <span class="val" id="cB">R$ 80</span></label><input type="range" id="iB" min="20" max="1000" step="10" value="80">
+      <label>Quantas voltam com o follow-up <span class="val" id="cC">2 de cada 10</span></label><input type="range" id="iC" min="1" max="4" value="2">
+      <div class="out"><small>Pode virar, por mês:</small><b id="cOut">R$ 0</b><small id="cCmp"></small></div>
+      <p><small>Simulação com os números que você escolheu, não é promessa de resultado: depende do seu movimento e do que você vende.</small></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="tudo"><div class="wrap">
+  <span class="eyebrow">Tudo incluído</span>
+  <h2>Uma equipe de atendimento inteira por menos de R$ 17 por mês.</h2>
+  <div class="inc">
+    <div>Atendente com IA no WhatsApp 24 horas</div><div>Entende áudio, foto e PDF</div><div>Respostas só com o que você aprovou</div>
+    <div>Pedidos anotados com total</div><div>Cardápio ou catálogo online com link</div><div>Agenda, confirmação e lembrete</div>
+    <div>Follow-up de quem parou de responder</div><div>Retomada de pedido e carrinho</div><div>Reativação de clientes sumidos</div>
+    <div>Lista de espera, aniversário e retorno</div><div>Pedido de avaliação</div><div>Pix na conversa</div>
+    <div>Chama a equipe quando precisa</div><div>CRM com etapas de cada cliente</div><div>Relatórios e horários de pico</div>
+    <div>Painel no celular e no computador</div><div>Equipe com acesso ao painel</div><div>Resumo semanal no seu WhatsApp</div>
+  </div>
+  <div class="incbar"><div><small style="color:#bbb">Plano anual com 100 mensagens de IA para começar</small><br><b>R$ 197 <i>por ano</i></b></div><a class="btn red" href="#comprar">Quero a minha</a></div>
 </div></section>
 
 <section class="dark" id="demo"><div class="wrap">
@@ -291,6 +376,29 @@ $('f').onsubmit = async e => {
     location.href = j.url;
   } catch (er) { $('err').textContent = er.message; $('go').disabled = false; $('go').textContent = 'Ir para o pagamento'; }
 };
+</script>
+<script>
+(function(){
+  var M={restaurante:['Restaurante e delivery',[['conversas','A IA anota o pedido','Cardápio, total, entrega e forma de pagamento, até por áudio.'],['pedidos','O pedido cai pronto','Você aceita, manda para a cozinha e acompanha a entrega.'],['nvhome','Seu painel','Créditos, conversas, pedidos do dia e o WhatsApp num lugar só.'],['nvrel','Relatórios','Mensagens, o que a IA resolveu sozinha e horários de pico.']]],
+    loja:['Loja e moda',[['conversas','A IA vende a peça','Tamanho, preço, entrega e Pix, e separa o produto para o cliente.'],['catalogo','Seu catálogo','A IA responde só com o que está cadastrado: nada de preço inventado.'],['nvhome','Seu painel','Créditos, conversas e WhatsApp num lugar só.'],['creditos','Créditos','Você vê o saldo e recarrega quando quiser, sem mensalidade.']]],
+    servicos:['Clínicas e serviços',[['conversas','A IA agenda sozinha','Tira dúvida de valor, oferece horários livres e confirma.'],['agenda','Agenda cheia e confirmada','Com lembrete na véspera, para reduzir faltas.'],['nvhome','Seu painel','Créditos, conversas e WhatsApp num lugar só.'],['nvrel','Relatórios','Mensagens, atendimentos e horários de pico.']]]};
+  var seg='restaurante',scr=0,timer,img=document.getElementById('pvImg');
+  function draw(){var S=M[seg][1];
+    document.getElementById('pvTabs').innerHTML=Object.keys(M).map(function(k){return '<button class="'+(k===seg?'on':'')+'" data-s="'+k+'">'+M[k][0]+'</button>'}).join('');
+    document.getElementById('pvScr').innerHTML=S.map(function(x,i){return '<button class="'+(i===scr?'on':'')+'" data-i="'+i+'"><b>'+x[1]+'</b><span>'+x[2]+'</span></button>'}).join('');
+    img.style.opacity=.2;var src='/demo/'+seg+'-'+S[scr][0]+'.jpg';var n=new Image();n.onload=function(){img.src=src;img.style.opacity=1};n.src=src;}
+  function auto(){clearInterval(timer);timer=setInterval(function(){scr=(scr+1)%M[seg][1].length;draw()},4500)}
+  document.getElementById('pvTabs').onclick=function(e){var b=e.target.closest('button');if(!b)return;seg=b.dataset.s;scr=0;draw();auto()};
+  document.getElementById('pvScr').onclick=function(e){var b=e.target.closest('button');if(!b)return;scr=+b.dataset.i;draw();clearInterval(timer)};
+  draw();auto();
+  var a=document.getElementById('iA'),b=document.getElementById('iB'),c=document.getElementById('iC');
+  function brl(v){return 'R$ '+Math.round(v).toLocaleString('pt-BR')}
+  function calc(){var A=+a.value,B=+b.value,C=+c.value,v=A*4.3*(C/10)*B;
+    document.getElementById('cA').textContent=A;document.getElementById('cB').textContent=brl(B);document.getElementById('cC').textContent=C+' de cada 10';
+    document.getElementById('cOut').textContent=brl(v);
+    document.getElementById('cCmp').textContent=v>0?'O plano custa R$ 197 por ano, menos de R$ 17 por mês.':'';}
+  [a,b,c].forEach(function(x){x.oninput=calc});calc();
+})();
 </script>
 </body>
 </html>
