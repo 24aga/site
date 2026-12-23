@@ -13,18 +13,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{--k:#0A0A0A;--r:#E10600;--w:#fff;--g:#F4F4F4;--z:#FAFAFA;--l:#E6E6E6;--m:#6B6B6B;--p:#FFF2F1}
+:root{--k:#0A0A0A;--r:#22C55E;--w:#fff;--g:#F4F4F4;--z:#FAFAFA;--l:#E6E6E6;--m:#6B6B6B;--p:#E9F9EF}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--k);background:var(--w);-webkit-font-smoothing:antialiased;line-height:1.55}
 a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--r)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0F6B35}
+.hero .eyebrow,.segbox .eyebrow,[style*="background:var(--k)"] .eyebrow{color:#4ADE80}
 h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.12;margin:0}
 h2{font-size:clamp(26px,3.6vw,40px);font-weight:800;margin:8px 0 14px}
 p.lead{font-size:18px;color:#333;max-width:680px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:16px 24px;font:700 16px Inter;cursor:pointer;text-decoration:none;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
-.btn.red{background:var(--r);color:#fff;box-shadow:0 10px 30px rgba(225,6,0,.35)}
+.btn.red{background:var(--r);color:#04140A;box-shadow:0 10px 30px rgba(34,197,94,.35)}
 .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
 .btn.dark{background:var(--k);color:#fff}
 .test{background:#0A0A0A;color:#bdbdbd;text-align:center;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-bottom:1px solid #222}
@@ -35,7 +36,7 @@ p.lead{font-size:18px;color:#333;max-width:680px}
 .top nav a{color:#ddd;text-decoration:none;font-size:14px;margin-left:22px}.top nav a.btn{color:#fff;padding:10px 16px;font-size:14px}
 @media(max-width:760px){.top nav a:not(.btn){display:none}}
 /* hero */
-.hero{background:radial-gradient(70% 60% at 85% 10%,rgba(225,6,0,.35),transparent 60%),var(--k);color:#fff;padding:72px 0 84px;overflow:hidden}
+.hero{background:radial-gradient(70% 60% at 85% 10%,rgba(34,197,94,.35),transparent 60%),var(--k);color:#fff;padding:72px 0 84px;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
 .hero h1{font-size:clamp(32px,4.8vw,54px);font-weight:800;letter-spacing:-.02em}
@@ -69,7 +70,7 @@ section{padding:84px 0;scroll-margin-top:64px}
 .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
 .steps .card{position:relative;padding-top:52px}
-.steps .card:before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;top:16px;left:22px;width:30px;height:30px;border-radius:50%;background:var(--r);color:#fff;font:800 12px Montserrat;display:grid;place-items:center}
+.steps .card:before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;top:16px;left:22px;width:30px;height:30px;border-radius:50%;background:var(--r);color:#04140A;font:800 12px Montserrat;display:grid;place-items:center}
 .segs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .seg{border:1.5px solid var(--l);background:#fff;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14.5px;cursor:pointer}
 .seg.on{border-color:var(--r);background:var(--p);color:var(--r)}
@@ -79,8 +80,8 @@ section{padding:84px 0;scroll-margin-top:64px}
 .price{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
 @media(max-width:860px){.price{grid-template-columns:1fr}}
 .plan{border:1px solid var(--l);border-radius:22px;padding:28px;background:#fff;display:flex;flex-direction:column}
-.plan.hl{border:2px solid var(--r);box-shadow:0 20px 60px rgba(225,6,0,.12)}
-.plan .tag{align-self:flex-start;background:var(--r);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px;margin-bottom:12px}
+.plan.hl{border:2px solid var(--r);box-shadow:0 20px 60px rgba(34,197,94,.12)}
+.plan .tag{align-self:flex-start;background:var(--r);color:#04140A;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px;margin-bottom:12px}
 .plan h3{font-size:22px}.plan .v{font-family:Montserrat;font-size:46px;font-weight:800;margin:10px 0 0}.plan .v small{font-size:16px;font-weight:600;color:var(--m)}
 .plan .eq{color:var(--m);font-size:14px;margin-bottom:16px}
 .plan ul{list-style:none;padding:0;margin:0 0 22px;flex:1}.plan li{padding:7px 0 7px 26px;position:relative;font-size:15px;border-top:1px solid var(--z)}
@@ -111,7 +112,7 @@ details p{margin:10px 0 0;color:#444}
 .opt input{position:absolute;opacity:0;pointer-events:none;width:auto}
 .opt label:has(input:checked){border-color:var(--r);background:var(--p)}
 .form .btn{width:100%;margin-top:16px}
-.err{color:var(--r);font-size:14px;min-height:1.2em;margin:8px 0 0}
+.err{color:#B45309;font-size:14px;min-height:1.2em;margin:8px 0 0}
 .hp{position:absolute;left:-9999px}
 footer{background:var(--k);color:#9a9a9a;font-size:13.5px;padding:36px 0;border-top:3px solid var(--r)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -247,7 +248,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </form>
 </div></section>
 
-<footer><div class="wrap"><div><b style="color:#fff">24<span style="color:#E10600">AGÁ</span></b> · ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · Juara/MT</div><div>Atendemos todo o Brasil online</div></div></footer>
+<footer><div class="wrap"><div><b style="color:#fff">24<span style="color:#22C55E">AGÁ</span></b> · ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · Juara/MT</div><div>Atendemos todo o Brasil online</div></div></footer>
 <a class="wa-float" data-wa href="#">💬 WhatsApp</a>
 
 <script>
