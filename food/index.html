@@ -27,14 +27,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-:root{--ink:#14110F;--muted:#6B635C;--line:#ECE6DF;--bg:#FFF9F3;--card:#fff;--fire:#E4572E;--fire2:#C2410C;--yel:#FFB020;--dark:#0B0B0F;--blue:#1F5BFF;--ok:#16A34A}
+:root{--ink:#14110F;--muted:#6B635C;--line:#ECE6DF;--bg:#FFF9F3;--card:#fff;--fire:#16A34A;--fire2:#15803D;--yel:#FFB020;--dark:#0B0B0F;--blue:#16A34A;--ok:#16A34A}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;max-width:100%;overflow-x:clip}
 a{color:inherit}
 .in{max-width:1120px;margin:0 auto;padding:0 18px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:16px 22px;font:700 16px Inter;text-decoration:none;cursor:pointer;transition:transform .12s}
 .btn:hover{transform:translateY(-1px)}
-.btn.fire{background:var(--fire);color:#fff;box-shadow:0 12px 30px rgba(228,87,46,.35)}
+.btn.fire{background:var(--fire);color:#fff;box-shadow:0 12px 30px rgba(22,163,74,.35)}
 .btn.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
 .btn.dark{background:var(--dark);color:#fff}
 .btn.wa{background:#25D366;color:#fff}
@@ -47,7 +47,7 @@ nav .in{display:flex;justify-content:space-between;align-items:center;height:62p
 .lg small{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#FFB4A0;display:block;margin-top:2px}
 nav .btn{padding:10px 16px;font-size:14px}
 /* hero */
-.hero{background:radial-gradient(70% 70% at 85% 30%,rgba(228,87,46,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(255,176,32,.18),transparent),var(--dark);color:#fff;padding:54px 0 70px;overflow:hidden}
+.hero{background:radial-gradient(70% 70% at 85% 30%,rgba(22,163,74,.45),transparent 60%),radial-gradient(50% 60% at 0% 100%,rgba(255,176,32,.18),transparent),var(--dark);color:#fff;padding:54px 0 70px;overflow:hidden}
 .hero .in{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--yel);background:rgba(255,176,32,.12);padding:6px 12px;border-radius:999px}
 h1{font-family:Montserrat;font-weight:900;font-size:clamp(34px,6vw,58px);line-height:1.03;letter-spacing:-.03em;margin:16px 0 14px}
@@ -58,7 +58,7 @@ h1 em{font-style:italic;color:var(--fire)}
 /* celular */
 .phone{justify-self:center;width:300px;max-width:100%;background:#000;border-radius:42px;padding:10px;box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 2px #2a2a2a;transform:rotate(2deg)}
 .scr{background:#0F1218;border-radius:33px;overflow:hidden;height:600px;position:relative;color:#F3F4F6}
-.scr .cv{height:120px;background:linear-gradient(135deg,#7C2D12,#E4572E 60%,#FFB020)}
+.scr .cv{height:120px;background:linear-gradient(135deg,#0F6B35,#16A34A 60%,#FFB020)}
 .scr .lo{width:64px;height:64px;border-radius:18px;background:#fff;color:var(--fire);display:grid;place-items:center;font:900 26px Montserrat;margin:-32px 0 0 16px;border:3px solid #0F1218}
 .scr h4{font-family:Montserrat;margin:8px 16px 2px;font-size:19px}
 .scr .ab{margin:0 16px;color:#9CA3AF;font-size:12px}
@@ -73,7 +73,7 @@ h1 em{font-style:italic;color:var(--fire)}
 .scr .it b{font-size:13px;display:block}
 .scr .it small{color:#9CA3AF;font-size:11px;display:block;margin:2px 0 4px}
 .scr .it .p{font-weight:800;font-size:13px}
-.scr .it .im{width:62px;height:62px;border-radius:10px;flex:none;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,#3B1D0E,#7C2D12)}
+.scr .it .im{width:62px;height:62px;border-radius:10px;flex:none;display:grid;place-items:center;font-size:30px;background:linear-gradient(135deg,#3B1D0E,#0F6B35)}
 .scr .bag{position:absolute;left:10px;right:10px;bottom:12px;background:var(--fire);border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;font-weight:800;font-size:13px}
 /* seções */
 section{padding:70px 0}
@@ -106,7 +106,7 @@ h2{font-family:Montserrat;font-weight:800;font-size:clamp(28px,4.5vw,42px);line-
 .calc .row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding:10px 0;font-size:15px}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;align-items:stretch}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
-.plan.top{border:2px solid var(--fire);box-shadow:0 20px 50px rgba(228,87,46,.18);position:relative}
+.plan.top{border:2px solid var(--fire);box-shadow:0 20px 50px rgba(22,163,74,.18);position:relative}
 .plan.top::before{content:"MAIS ESCOLHIDO";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--fire);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;padding:5px 12px;border-radius:999px}
 .plan h3{font-family:Montserrat;font-size:20px;margin:0}
 .plan .pr{font:900 40px Montserrat;margin:10px 0 2px}
@@ -125,7 +125,7 @@ h2{font-family:Montserrat;font-weight:800;font-size:clamp(28px,4.5vw,42px);line-
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:10px}
 .faq summary{font-weight:700;cursor:pointer;font-size:16px}
 .faq p{color:var(--muted);line-height:1.55;margin:10px 0 0}
-.final{background:radial-gradient(60% 80% at 50% 0%,rgba(228,87,46,.5),transparent),var(--dark);color:#fff;border-radius:30px;padding:46px 24px;text-align:center}
+.final{background:radial-gradient(60% 80% at 50% 0%,rgba(22,163,74,.5),transparent),var(--dark);color:#fff;border-radius:30px;padding:46px 24px;text-align:center}
 .final h2{color:#fff}
 footer{padding:30px 0 90px;color:var(--muted);font-size:13px;text-align:center}
 .waf{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
@@ -133,12 +133,12 @@ footer{padding:30px 0 90px;color:var(--muted);font-size:13px;text-align:center}
 @media (max-width:900px){.hero .in{grid-template-columns:1fr}.phone{transform:none;margin-top:10px}.pains,.steps,.feats,.plans{grid-template-columns:1fr}.calc{grid-template-columns:1fr}section{padding:54px 0}nav .hide-m{display:none}}
 .cta-in{display:flex;flex-direction:column;align-items:center;gap:8px;margin:28px auto 0;text-align:center}.cta-in span{font-size:13px;color:var(--muted)}
 .trialbar{display:none}
-@media (max-width:900px){.trialbar{display:flex;position:fixed;left:12px;right:84px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;justify-content:center;align-items:center;background:var(--fire);color:#fff;font-weight:800;font-size:15px;border-radius:14px;padding:14px 12px;text-decoration:none;box-shadow:0 10px 30px rgba(228,87,46,.45)}}
+@media (max-width:900px){.trialbar{display:flex;position:fixed;left:12px;right:84px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;justify-content:center;align-items:center;background:var(--fire);color:#fff;font-weight:800;font-size:15px;border-radius:14px;padding:14px 12px;text-decoration:none;box-shadow:0 10px 30px rgba(22,163,74,.45)}}
 </style>
 <!--seo-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "24AGÁ", "url": "https://24aga.com.br", "logo": "https://24aga.com.br/icon-512.png", "legalName": "ROITY BUSINESS SOLUTIONS LTDA", "taxID": "53.472.596/0001-99", "contactPoint": {"@type": "ContactPoint", "telephone": "+55-66-99908-7424", "contactType": "sales", "availableLanguage": "Portuguese"}, "sameAs": ["https://www.instagram.com/24aga.app/", "https://www.facebook.com/profile.php?id=61596516661834"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "24AGÁ", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS", "description": "Atendente com inteligência artificial no WhatsApp que responde, agenda e vende 24 horas para clínicas, empresas e restaurantes.", "offers": {"@type": "AggregateOffer", "priceCurrency": "BRL", "lowPrice": "0", "highPrice": "497", "offerCount": "6"}, "url": "https://24aga.com.br"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "É grátis mesmo? Qual a pegadinha?", "acceptedAnswer": {"@type": "Answer", "text": "É grátis para sempre no plano Grátis: cardápio online, link próprio e pedidos no WhatsApp e no painel. Se um dia quiser cozinha, impressão, avisos automáticos ou a IA, você faz upgrade. Sem cartão para começar."}}, {"@type": "Question", "name": "Vocês cobram comissão por pedido?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Em nenhum plano. Você paga só a mensalidade do plano escolhido (ou nada, no Grátis)."}}, {"@type": "Question", "name": "Preciso de computador?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Dá para montar o cardápio, subir fotos e aceitar pedidos pelo celular. Para imprimir comanda, use um computador ou tablet com impressora térmica."}}, {"@type": "Question", "name": "O cliente precisa baixar aplicativo?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ele abre seu link, monta a sacola e envia o pedido pelo WhatsApp que ele já usa."}}, {"@type": "Question", "name": "Já tenho o cardápio em PDF. Preciso digitar tudo?", "acceptedAnswer": {"@type": "Answer", "text": "No plano Delivery você envia o PDF e a nossa IA cadastra os itens com preço, descrição e categoria. No Grátis, você cadastra pelo celular em poucos minutos."}}, {"@type": "Question", "name": "Como funcionam os planos com IA (Start, Pro e Max)?", "acceptedAnswer": {"@type": "Answer", "text": "O preço acompanha o tamanho do seu movimento: Start atende até 500 clientes diferentes por mês (R$ 197), Pro até 1.500 (R$ 297) e Max até 4.000 (R$ 497). O mesmo cliente pedindo várias vezes no mês conta uma vez só. Se passar do limite, a IA passa a conversa para a sua equipe e você pode subir de plano quando quiser."}}, {"@type": "Question", "name": "Como funciona a IA?", "acceptedAnswer": {"@type": "Answer", "text": "No plano Delivery + IA, uma atendente virtual responde no WhatsApp do restaurante 24h: tira dúvidas do cardápio, anota itens e observações, pergunta entrega ou retirada, endereço e pagamento, mostra o total e só confirma quando o cliente disser sim. O pedido cai direto no painel."}}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://24aga.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Restaurantes", "item": "https://24aga.com.br/food/"}]}</script><!--/seo-ld-->
 </head>
 <body>
-<nav><div class="in"><a class="lg" href="/food/"><img src="/food-favicon.svg" alt=""><span><b>24<i>AGÁ</i> <span style="color:#E4572E">Food</span></b><small>cardápio + pedidos</small></span></a>
+<nav><div class="in"><a class="lg" href="/food/"><img src="/food-favicon.svg" alt=""><span><b>24<i>AGÁ</i> <span style="color:#16A34A">Food</span></b><small>cardápio + pedidos</small></span></a>
   <div style="display:flex;gap:8px"><a class="btn ghost hide-m" href="#planos">Planos</a><a class="btn fire" href="https://app.24aga.com.br/criar.html" data-ev="cta-nav">Criar grátis</a></div></div></nav>
 
 <header class="hero"><div class="in">
