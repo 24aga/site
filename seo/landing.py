@@ -5,16 +5,16 @@ from shell import ORG, faq_ld, crumbs_ld
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = open(os.path.join(ROOT, 'business/index.html'), encoding='utf-8').read()
 CSS = src[src.index('<style>'):src.index('</style>') + 8]
-CSS = (CSS.replace('--acc:#7C3AED;--acc2:#5B21B6;--lil:#C9B3FF;--dark:#0A0812', '--acc:#1F5BFF;--acc2:#0A2BB8;--lil:#A9C2FF;--dark:#05070D')
-       .replace('#9B6BFF', '#6E97FF').replace('rgba(124,58,237,', 'rgba(31,91,255,').replace('rgba(155,107,255,', 'rgba(110,151,255,')
-       .replace('--bg:#FAF8FF', '--bg:#F4F7FC').replace('--line:#E8E3F2', '--line:#DFE5EF').replace('--muted:#635C73', '--muted:#5B6678').replace('--ink:#15121F', '--ink:#0B1220')
-       .replace('#DDD6EE', '#D5DDF0').replace('#BFB6D3', '#AEB9D3').replace('#E6DEFF', '#DCE6FF').replace('linear-gradient(135deg,#7C3AED,#1F5BFF)', 'linear-gradient(135deg,#3B73FF,#0A2BB8)'))
+CSS = (CSS.replace('--acc:#16A34A;--acc2:#0F6B35;--lil:#C9B3FF;--dark:#05120A', '--acc:#16A34A;--acc2:#0F6B35;--lil:#A9C2FF;--dark:#05070D')
+       .replace('#4ADE80', '#4ADE80').replace('rgba(22,163,74,', 'rgba(22,163,74,').replace('rgba(74,222,128,', 'rgba(74,222,128,')
+       .replace('--bg:#F6FFF9', '--bg:#F4F7FC').replace('--line:#E3F2E8', '--line:#DFE5EF').replace('--muted:#635C73', '--muted:#5B6678').replace('--ink:#15121F', '--ink:#0B1220')
+       .replace('#D6EEDD', '#D5DDF0').replace('#B6D3C0', '#AEB9D3').replace('#E6DEFF', '#D7F5E1').replace('linear-gradient(135deg,#16A34A,#16A34A)', 'linear-gradient(135deg,#22C55E,#0F6B35)'))
 TAIL = src[src.index('<script src="/precos.js'):]
 WA = src[src.index('<a class="waf"'):]; SVG = WA[WA.index('<svg'):WA.index('</a>')]
 COMMON_FAQ = [('Preciso trocar meu número de WhatsApp?', 'Não. A 24AGÁ conecta no número que você já usa, por QR Code, e o WhatsApp continua funcionando normal no seu celular.'),
               ('E se eu quiser responder pessoalmente?', 'É só responder pelo próprio WhatsApp ou pelo app: a IA sai daquela conversa na hora. Depois você devolve para ela com um toque.'),
               ('Ela entende áudio?', 'Sim. Ela ouve os áudios dos clientes e responde por texto.'),
-              ('Tem fidelidade?', 'Os planos têm período mínimo informado no contrato. O teste grátis não tem compromisso nenhum.')]
+              ('Tem fidelidade?', 'O plano é anual, pago uma vez, sem mensalidade. Nas compras online você pode desistir em até 7 dias. O teste grátis não tem compromisso nenhum.')]
 
 def page(d):
     k, seg = d['path'], d['seg']; T = f'https://app.24aga.com.br/teste.html?segmento={seg}'
@@ -71,11 +71,10 @@ def page(d):
   <div class="step"><div class="em">🧠</div><b>A IA aprende o seu negócio</b><p>Serviços, preços, horários e regras. Você aprova tudo o que ela pode dizer.</p></div>
   <div class="step"><div class="em">🚀</div><b>Ela começa a atender</b><p>Você acompanha pelo app no celular e assume qualquer conversa quando quiser.</p></div></div>
   <div class="cta-in">{cta('cta-como', '🚀 Conectar meu WhatsApp e testar grátis')}{sub}</div></div></section>
-<section id="planos" style="padding-top:0"><div class="in"><div class="center"><span class="k">Planos</span><h2>Menos que um funcionário. Trabalha 24 horas.</h2><div style="margin:6px 0 0"><span data-p24-badge hidden style="display:inline-block;background:#DC2626;color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;padding:6px 12px;border-radius:999px"></span></div><p class="sub">Um ou dois clientes a mais por mês já pagam a mensalidade. Veja todos os detalhes em <a href="/precos/">preços</a>.</p></div>
-  <div class="plans">
-    <div class="plan"><h3>Essencial</h3><div class="pr" data-p24="essencial:m">R$ 397<small>/mês</small></div><p class="who">Negócios pequenos · implantação <span data-p24="essencial:s">R$ 1.500</span></p><ul><li>Atendente com IA no WhatsApp 24h</li><li>Até 300 conversas por mês</li><li>Agenda, lembretes e confirmação</li><li>Follow-up automático</li><li>Pix na conversa</li></ul>{plan('essencial', 'Essencial', 'dark')}</div>
-    <div class="plan top"><h3>Profissional</h3><div class="pr" data-p24="profissional:m">R$ 697<small>/mês</small></div><p class="who">Equipes de 2 a 5 pessoas · implantação <span data-p24="profissional:s">R$ 2.500</span></p><ul><li>Tudo do Essencial</li><li>Até 800 conversas por mês</li><li>Agenda por profissional</li><li>Campanhas e clientes sumidos</li><li>Avaliações no Google</li></ul>{plan('profissional', 'Profissional', 'pri')}</div>
-    <div class="plan"><h3>Premium</h3><div class="pr" data-p24="premium:m">R$ 1.197<small>/mês</small></div><p class="who">Negócios maiores ou com filiais · implantação <span data-p24="premium:s">R$ 3.800</span></p><ul><li>Tudo do Profissional</li><li>Até 2.000 conversas por mês</li><li>Várias unidades e equipes</li><li>Relatórios por unidade</li><li>Acompanhamento semanal no 1º mês</li></ul>{plan('premium', 'Premium', 'dark')}</div>
+<section id="planos" style="padding-top:0"><div class="in"><div class="center"><span class="k">Planos</span><h2>Menos que um funcionário. Trabalha 24 horas.</h2><p class="sub">Um ou dois clientes a mais por mês já pagam o ano inteiro. Veja todos os detalhes em <a href="/precos/">preços</a>.</p></div>
+  <div class="plans" style="max-width:780px;margin-left:auto;margin-right:auto;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+    <div class="plan"><h3>Plano anual</h3><div class="pr">R$ 197<small>/ano</small></div><p class="who">Menos de R$ 17 por mês · Pix ou até 4x no cartão</p><ul><li>Atendente com IA no WhatsApp 24h</li><li>Entende áudio, fotos e documentos</li><li>Agenda, lembretes e confirmação</li><li>Follow-up automático</li><li>Pix na conversa</li><li>100 mensagens de IA para começar</li></ul><a class="btn dark" href="/nova/#comprar" data-ev="plan-anual">Quero o plano anual</a></div>
+    <div class="plan top"><h3>Anual + implementação</h3><div class="pr">R$ 394<small> no 1º ano</small></div><p class="who">R$ 197 do plano + R$ 197 da implementação (uma vez)</p><ul><li>Tudo do plano anual</li><li>Videochamada com a nossa equipe</li><li>Cadastro dos seus serviços e preços</li><li>Treino da IA com as perguntas do seu negócio</li><li>Conexão do WhatsApp e testes juntos</li></ul><a class="btn pri" href="/nova/#comprar" data-ev="plan-anual-impl">Quero com implementação</a></div>
   </div><div class="trial"><div><b>Teste grátis antes de decidir</b><p>A IA responde até 100 mensagens e ouve até 5 áudios dos seus clientes. Sem cartão.</p></div>{cta('cta-trial', 'Começar teste grátis →', 'btn')}</div></div></section>
 <section style="padding-top:0"><div class="in"><div class="center"><span class="k">Dúvidas</span><h2>Perguntas frequentes</h2></div><div class="faq">{faq}</div>
   <div class="cta-in">{cta('cta-duvidas', '🚀 Ainda com dúvida? Teste grátis, sem cartão')}{sub}</div>

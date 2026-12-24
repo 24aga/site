@@ -325,31 +325,33 @@ function pitchView() {
     </div></section>
 
     <section class="band light" id="planos"><div class="wrap">
-      <span class="eyebrow">Planos e valores</span>
-      <h2>Implantação uma vez. Mensalidade fixa.</h2>
-      ${window.P24 && P24.offer() ? `<div style="margin:4px 0 10px"><span style="display:inline-block;background:#DC2626;color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;padding:6px 12px;border-radius:999px">${P24.badge()}</span></div>` : ''}
-      <p class="lead">A implantação cobre configurar o WhatsApp, cadastrar os serviços e treinar a IA com o jeito da sua clínica. A mensalidade cobre a plataforma rodando, a IA, os lembretes e o suporte.</p>
-      <div class="pricing">${PLANS24.map(p => `<div class="price ${p.top ? 'top' : ''}">${p.top ? '<span class="ribbon">Mais escolhido</span>' : ''}
-        <h4>${p.name}</h4><p class="who">${p.who}</p>
-        <div class="pv">${p24h(p.price, '<span>/mês</span>')}</div>
-        <div class="impl">+ implantação de ${p24h(p.impl)} (uma vez) · 30 dias grátis de mensalidade</div>
-        <ul>${p.feats.map(f => `<li>${ic('check')}<span>${f}</span></li>`).join('')}</ul>
-        <details><summary>O que a implantação inclui</summary><ul>${IMPL24[p.k].map(f => `<li>${ic('check')}<span>${f}</span></li>`).join('')}</ul></details>
-        <button class="btn ${p.top ? 'primary' : ''} wide" data-a="choosePlan" data-k="${p.k}">Quero o ${p.name}</button><p class="xs" style="text-align:center;margin:8px 0 0;opacity:.75">Comece com teste grátis</p></div>`).join('')}</div>
+      <span class="eyebrow">Plano e valores</span>
+      <h2>Um pagamento por ano. Sem mensalidade.</h2>
+      <p class="lead">A atendente com IA no WhatsApp da sua clínica por R$ 197 por ano, menos de R$ 17 por mês. Prefere receber tudo pronto? Nossa equipe faz a implementação com você.</p>
+      <div class="pricing"><div class="price">
+        <h4>Plano anual</h4><p class="who">Você mesmo configura, com o painel guiando passo a passo</p>
+        <div class="pv"><b>R$ 197</b><span>/ano</span></div>
+        <div class="impl">Pix à vista ou até 4x no cartão · menos de R$ 17 por mês</div>
+        <ul><li>${ic('check')}<span>Atendente com IA no WhatsApp, 24 horas</span></li><li>${ic('check')}<span>Entende áudio, fotos e documentos</span></li><li>${ic('check')}<span>Agenda, confirmação e lembrete de consulta</span></li><li>${ic('check')}<span>Follow-up de quem parou de responder</span></li><li>${ic('check')}<span>Funil de pacientes, relatórios e equipe no painel</span></li><li>${ic('check')}<span>100 mensagens de IA incluídas para começar</span></li></ul>
+        <a class="btn wide" href="/nova/#comprar">Quero o plano anual</a><p class="xs" style="text-align:center;margin:8px 0 0;opacity:.75">Ou comece com o teste grátis</p></div><div class="price top"><span class="ribbon">Mais escolhido</span>
+        <h4>Plano anual + implementação</h4><p class="who">Nossa equipe configura com você e entrega rodando</p>
+        <div class="pv"><b>R$ 394</b><span> no 1º ano</span></div>
+        <div class="impl">R$ 197 do plano + R$ 197 da implementação (uma vez)</div>
+        <ul><li>${ic('check')}<span>Tudo do plano anual</span></li><li>${ic('check')}<span>Videochamada com a nossa equipe</span></li><li>${ic('check')}<span>Cadastro dos seus serviços e valores</span></li><li>${ic('check')}<span>Treino da IA com as perguntas da sua clínica</span></li><li>${ic('check')}<span>Conexão do WhatsApp e testes juntos</span></li></ul>
+        <a class="btn primary wide" href="/nova/#comprar">Quero com implementação</a><p class="xs" style="text-align:center;margin:8px 0 0;opacity:.75">Ou comece com o teste grátis</p></div></div>
       <div class="trial24"><div><b>Teste grátis antes de decidir</b><span>A IA atende no WhatsApp da sua clínica: até 100 respostas e 5 áudios, sem cartão.</span></div><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="planos">Começar teste grátis</a></div>
       <div class="pnotes">
-        <div>${ic('check')}<span><b>Incluído na mensalidade:</b> IA, servidor, banco de dados no Brasil, lembretes de consulta, notificações, suporte e atualizações.</span></div>
+        <div>${ic('check')}<span><b>Incluído no plano:</b> IA, servidor, dados no Brasil, lembretes de consulta, notificações, suporte e atualizações.</span></div>
         <div>${ic('wallet')}<span><b>Sem custo por mensagem no WhatsApp:</b> a conexão é pelo QR Code, no número que você já usa. Para proteger o número, não fazemos disparo em massa.</span></div>
-        <div>${ic('cal')}<span>Conversa extra além do limite: R$ 0,50. Pagamento anual: 2 meses grátis. Contrato mínimo de 6 meses.</span></div>
+        <div>${ic('cal')}<span><b>Créditos de IA:</b> 100 mensagens incluídas para começar. Depois, recarga a partir de R$ 20 (1 crédito = R$ 0,10 por resposta comum). Sem cobrança automática.</span></div>
       </div>
-      <div class="row" style="margin-top:18px"><a class="btn" href="proposta-24aga.pdf" target="_blank" rel="noopener">${ic('doc')} Baixar a proposta em PDF</a></div>
     </div></section>
 
     <section class="band" id="comparar"><div class="wrap">
       <span class="eyebrow">Faça a conta</span>
       <h2>Recepcionista ou 24AGÁ?</h2>
-      <div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Recepcionista</th><th class="us">24AGÁ Profissional</th></tr></thead><tbody>
-        ${[['Custo mensal','R$ 3.000 a R$ 4.000 com encargos',money0((PLANS24.find(p => p.k === 'profissional') || {}).price || 697)],['Horário','Horário comercial','24 horas, 7 dias'],['Tempo de resposta','Quando consegue','Segundos'],['Férias, faltas, atestado','Sim','Não'],['Atende várias conversas ao mesmo tempo','Uma por vez','Todas'],['Esquece de retornar','Acontece','Funil e lembretes automáticos'],['Relatório do mês','Manual','Automático']]
+      <div class="cmp-wrap"><table class="cmp"><thead><tr><th></th><th>Recepcionista</th><th class="us">24AGÁ</th></tr></thead><tbody>
+        ${[['Custo mensal','R$ 3.000 a R$ 4.000 com encargos','R$ 197 por ano'],['Horário','Horário comercial','24 horas, 7 dias'],['Tempo de resposta','Quando consegue','Segundos'],['Férias, faltas, atestado','Sim','Não'],['Atende várias conversas ao mesmo tempo','Uma por vez','Todas'],['Esquece de retornar','Acontece','Funil e lembretes automáticos'],['Relatório do mês','Manual','Automático']]
           .map(([a,b,c]) => `<tr><td>${a}</td><td>${b}</td><td class="us">${c}</td></tr>`).join('')}
       </tbody></table></div>
       <p class="muted-b">A 24AGÁ não substitui a sua equipe: faz o atendimento inicial e a organização, para que as pessoas cuidem do que precisa de gente.</p>
@@ -370,10 +372,10 @@ function pitchView() {
         ['A IA pode falar algo errado para o paciente?','Ela só usa os textos que a clínica aprovou e segue regras fixas: não dá diagnóstico, não indica tratamento e não promete resultado. Todo agendamento passa pela sua aprovação, e qualquer assunto de saúde vai direto para a equipe.'],
         ['Preciso trocar meu número de WhatsApp?','Não. Conectamos o número que a clínica já usa, lendo um QR Code, como um aparelho a mais. Seus pacientes continuam falando com o mesmo número.'],
         ['E se o paciente quiser falar com uma pessoa?','A conversa passa para a equipe na hora, com todo o histórico. Fora do horário, a IA avisa quando a equipe retorna.'],
-        ['Quanto tempo leva para começar?','Depois da assinatura, a implantação leva de 7 a 15 dias: conexão do WhatsApp, cadastro dos serviços, treinamento da IA e da equipe.'],
+        ['Quanto tempo leva para começar?','Sozinho, você liga no mesmo dia: o painel guia passo a passo. Com a implementação, nossa equipe configura com você por videochamada e entrega rodando em poucos dias.'],
         ['O follow-up não vai incomodar meus pacientes?','Não. Você escolhe quantas mensagens e de quanto em quanto tempo. A 24AGÁ não envia à noite nem em dia fechado, para quando o paciente responde ou agenda e respeita quem pede PARAR.'],
         ['Funciona no celular?','Sim. Agenda, aprovações e conversas funcionam no celular e no computador, sem precisar baixar nada na loja.'],
-        ['Tem fidelidade?','O contrato mínimo é de 6 meses. Depois disso, você pode cancelar quando quiser.'],
+        ['Tem fidelidade?','O plano é anual, pago uma vez, sem mensalidade. Nas compras online você pode desistir em até 7 dias e recebe o valor de volta.'],
       ].map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
       <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="duvidas">🚀 Ainda com dúvida? Teste grátis, sem cartão</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
     </div></section>
@@ -388,7 +390,7 @@ function pitchView() {
         <div class="grid2"><div class="field"><label for="ld-w">WhatsApp</label><input class="input" id="ld-w" required inputmode="tel" autocomplete="tel" placeholder="(65) 99999-9999"></div>
         <div class="field"><label for="ld-ci">Cidade</label><input class="input" id="ld-ci" autocomplete="address-level2"></div></div>
         <div class="grid2"><div class="field"><label for="ld-s">Segmento</label><select class="input" id="ld-s">${NICHE_KEYS.map(k => `<option value="${k}" ${k===nk?'selected':''}>${esc(NICHES[k].label)}</option>`).join('')}</select></div>
-        <div class="field"><label for="ld-p">Plano de interesse</label><select class="input" id="ld-p">${PLANS24.map(p => `<option value="${p.k}" ${UI.plan===p.k?'selected':''}>${p.name} · ${money0(p.price)}/mês</option>`).join('')}<option value="indefinido">Ainda não sei</option></select></div></div>
+        <div class="field"><label for="ld-p">Plano de interesse</label><select class="input" id="ld-p"><option value="anual">Plano anual · R$ 197/ano</option><option value="anual_implementacao">Plano anual + implementação · R$ 394</option><option value="indefinido">Ainda não sei</option></select></div></div>
         <label class="consent"><input type="checkbox" id="ld-ok" required> Autorizo a 24AGÁ a me chamar no WhatsApp sobre a 24AGÁ e li a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</label>
         <button class="btn primary caps wide">Quero a 24AGÁ na minha clínica</button>
         <p class="xs" style="text-align:center;margin:10px 0 0">Prefere testar sozinho? <a href="https://app.24aga.com.br/teste.html" data-trial="form"><b>Crie seu teste grátis em 2 minutos →</b></a></p>
@@ -420,7 +422,7 @@ const IC_WA = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="f
 function nextStepsModal() {
   openModal(`${mHead('Como contratar','Nenhum pagamento é feito por aqui.')}
   <div class="mb"><div class="timeline-v">
-    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Essencial, Profissional ou Premium, com contrato e política de privacidade (LGPD).'],['Implantação (7 a 15 dias)','Conexão do WhatsApp da clínica, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
+    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Plano anual de R$ 197, com ou sem implementação, e política de privacidade (LGPD).'],['Implementação (poucos dias)','Conexão do WhatsApp da clínica, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
       .map(([t,d])=>`<div><b>${t}</b><small>${d}</small></div>`).join('')}
   </div></div>
   <div class="mf"><button class="btn" data-a="closeModal">Fechar</button><button class="btn primary" data-a="scrollTo" data-t="contato">Falar com a equipe</button></div>`);

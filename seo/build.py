@@ -20,7 +20,7 @@ for p, t in pages.items(): write(p, t)
 # Schema nas páginas feitas à mão
 SOFT = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "24AGÁ", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS",
         "description": "Atendente com inteligência artificial no WhatsApp que responde, agenda e vende 24 horas para clínicas, empresas e restaurantes.",
-        "offers": {"@type": "AggregateOffer", "priceCurrency": "BRL", "lowPrice": "0", "highPrice": "1197", "offerCount": "8"}, "url": SITE}
+        "offers": {"@type": "AggregateOffer", "priceCurrency": "BRL", "lowPrice": "0", "highPrice": "497", "offerCount": "6"}, "url": SITE}
 HAND = {'index.html': ('Clínicas', '/'), 'business/index.html': ('Empresas', '/business/'), 'food/index.html': ('Restaurantes', '/food/'), 'salao/index.html': ('Salões', '/salao/'),
         'escritorio/index.html': ('Escritórios', '/escritorio/'), 'imobiliaria/index.html': ('Imobiliárias', '/imobiliaria/'), 'petshop/index.html': ('Pet shops', '/petshop/'), 'links/index.html': ('Links', '/links/')}
 for f, (nm, u) in HAND.items():
@@ -85,7 +85,7 @@ Fatos principais:
 - Agenda na agenda real do negócio, sem conflito, com aprovação da equipe em um toque.
 - Confirmação, lembretes, lista de espera, follow-up automático, Pix na conversa, entende áudio.
 - App para celular e computador com conversas, agenda, funil de clientes e relatórios em reais.
-- Preços: planos Essencial (R$ 397/mês), Profissional (R$ 697/mês) e Premium (R$ 1.197/mês) mais implantação única; restaurantes com cardápio grátis e planos a partir de R$ 97/mês. Sem comissão por venda ou pedido. Teste grátis sem cartão (100 mensagens).
+- Preços: plano anual de R$ 197 por ano (implementação com a equipe opcional, R$ 197 uma vez); restaurantes com cardápio grátis e planos a partir de R$ 97/mês. Sem comissão por venda ou pedido. Teste grátis sem cartão (100 mensagens).
 - Empresa: ROITY BUSINESS SOLUTIONS LTDA, CNPJ 53.472.596/0001-99. Contato: WhatsApp +55 66 99908-7424.
 
 ## Páginas principais

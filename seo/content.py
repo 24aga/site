@@ -8,17 +8,18 @@ def precos():
     dflt = {'essencial': (397, 1500), 'profissional': (697, 2500), 'premium': (1197, 3800)}
     food = [('resto_gratis', 'Cardápio grátis', 0, 0, 'Cardápio digital com pedidos no seu WhatsApp, para começar'), ('resto_delivery', 'Delivery', 97, 197, 'Cardápio digital próprio, pedidos no WhatsApp, sem comissão por pedido'), ('resto_ia', 'Delivery + IA Start', 197, 197, 'IA que anota pedidos no WhatsApp · até 500 conversas'),
             ('resto_ia_pro', 'Delivery + IA Pro', 297, 197, 'Até 1.500 conversas · cupons, entregas por bairro'), ('resto_ia_max', 'Delivery + IA Max', 497, 297, 'Até 4.000 conversas · para alto volume')]
-    rows = ''.join(f'<tr><td><b>{n}</b><br><small>{who}</small></td><td><span data-p24="{k}:m">R$ {dflt[k][0]}/mês</span></td><td><span data-p24="{k}:s">R$ {dflt[k][1]:,}</span></td><td>até {c:,} conversas/mês<br><small>{" · ".join(f)}</small></td></tr>'.replace(',', '.') for k, n, who, c, f in plans)
+    rows = '<tr><td><b>Plano anual</b><br><small>Você configura com o painel guiando</small></td><td>R$ 197/ano</td><td>Opcional</td><td>Atendente com IA no WhatsApp 24h · áudio, fotos e documentos · agenda e lembretes · follow-up · Pix na conversa · 100 mensagens de IA para começar</td></tr><tr><td><b>Plano anual + implementação</b><br><small>Nossa equipe configura com você</small></td><td>R$ 197/ano</td><td>R$ 197 (uma vez)</td><td>Tudo do plano anual · videochamada · cadastro dos serviços · treino da IA · conexão do WhatsApp e testes juntos</td></tr>'
     frows = ''.join(f'<tr><td><b>{n}</b></td><td><span data-p24="{k}:m">{"Grátis" if not m else f"R$ {m}/mês"}</span></td><td><span data-p24="{k}:s">{"Sem custo" if not s else f"R$ {s}"}</span></td><td>{d}</td></tr>' for k, n, m, s, d in food)
     faq = [('Tem teste grátis?', 'Sim. Clínicas, empresas, salões, escritórios, imobiliárias e pet shops testam grátis, sem cartão: a IA responde até 100 mensagens. Restaurantes têm o cardápio digital grátis.'),
-           ('O que é a implantação?', 'É o valor pago uma vez para configurar tudo: conexão do WhatsApp, cadastro de serviços e preços, regras da IA e treinamento da equipe.'),
-           ('Tem fidelidade?', 'Os planos têm período mínimo informado no contrato. O teste grátis não tem compromisso.'),
-           ('Paga comissão por venda ou pedido?', 'Não. A mensalidade é fixa. Não cobramos porcentagem sobre agendamentos, vendas ou pedidos.'),
-           ('Como funciona o pagamento?', 'Implantação por Pix ou cartão e mensalidade fixa todo mês. Você acompanha tudo pelo app.'),
-           ('O que conta como conversa?', 'Cada cliente atendido pela IA no período conta como uma conversa, não importa quantas mensagens troquem.')]
-    body = f'''<div class="art"><div class="tldr"><b>Resumo</b>Clínicas e negócios com agenda: de <b>R$ 397 a R$ 1.197 por mês</b>, mais implantação única. Restaurantes: cardápio digital grátis para começar e planos a partir de <b>R$ 97 por mês</b>, sem comissão por pedido. Sem taxa por venda ou agendamento. <span data-p24-badge hidden></span></div>
+           ('O que é a implementação?', 'É o valor pago uma vez para a nossa equipe configurar tudo com você: conexão do WhatsApp, cadastro de serviços e preços, regras da IA e testes.'),
+           ('Tem fidelidade?', 'O plano é anual, pago uma vez, sem mensalidade. Nas compras online você pode desistir em até 7 dias. O teste grátis não tem compromisso.'),
+           ('Paga comissão por venda ou pedido?', 'Não. O preço é fixo. Não cobramos porcentagem sobre agendamentos, vendas ou pedidos.'),
+           ('Como funciona o pagamento?', 'Plano anual por Pix à vista ou até 4x no cartão. Restaurantes pagam mensalidade fixa. Você acompanha tudo pelo app.'),
+           ('O que conta como conversa no Food?', 'Nos planos com IA do Food, cada cliente atendido pela IA no mês conta uma vez, não importa quantas mensagens troquem.')]
+    body = f'''<div class="art"><div class="tldr"><b>Resumo</b>Clínicas, empresas e negócios com agenda: <b>R$ 197 por ano</b>, menos de R$ 17 por mês. Implementação com a nossa equipe opcional, R$ 197 uma vez. Restaurantes: cardápio digital grátis para começar e planos a partir de <b>R$ 97 por mês</b>, sem comissão por pedido. Sem taxa por venda ou agendamento. <span data-p24-badge hidden></span></div>
 <h2>Clínicas, empresas, salões, escritórios, imobiliárias e pet shops</h2>
-<table><tr><th>Plano</th><th>Mensalidade</th><th>Implantação</th><th>Inclui</th></tr>{rows}</table>
+<table><tr><th>Plano</th><th>Preço</th><th>Implementação</th><th>Inclui</th></tr>{rows}</table>
+<p><b>Créditos de IA:</b> 1 crédito = R$ 0,10, uma resposta comum usa 1 crédito. Recargas a partir de R$ 20. Sem saldo, a IA pausa e nada é cobrado automaticamente. <a href="/nova/#comprar">Assinar o plano anual →</a></p>
 <h2>Restaurantes e delivery (24AGÁ Food)</h2>
 <table><tr><th>Plano</th><th>Mensalidade</th><th>Implantação</th><th>Para quem</th></tr>{frows}</table>
 <p>Compare com o custo de uma recepcionista na <a href="/comparativo/recepcionista-ou-atendente-ia/">página do comparativo</a> ou calcule quanto as faltas custam na <a href="/ferramentas/calculadora-de-faltas/">calculadora grátis</a>.</p>
@@ -26,9 +27,9 @@ def precos():
     ld = [ORG, faq_ld(faq), crumbs_ld([('Início', '/'), ('Preços', '/precos/')]),
           {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "24AGÁ", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS",
            "description": "Atendente com inteligência artificial no WhatsApp que responde, agenda e vende 24 horas.",
-           "offers": [{"@type": "Offer", "name": n, "price": str(dflt[k][0]), "priceCurrency": "BRL"} for k, n, *_ in plans] + [{"@type": "Offer", "name": n, "price": str(m), "priceCurrency": "BRL"} for k, n, m, s, d in food]}]
-    return page('/precos/', 'Preços da 24AGÁ · Atendente com IA no WhatsApp a partir de R$ 97/mês', 'Planos e valores da 24AGÁ: atendente com IA no WhatsApp para clínicas, empresas e restaurantes. Mensalidade fixa, sem comissão. Teste grátis.',
-                'Preços e planos', 'Mensalidade fixa, sem comissão por venda ou pedido. Teste grátis antes de decidir.', body, crumbs=[('Início', '/'), ('Preços', None)], ld=ld, src='precos',
+           "offers": [{"@type": "Offer", "name": "Plano anual", "price": "197", "priceCurrency": "BRL"}] + [{"@type": "Offer", "name": n, "price": str(m), "priceCurrency": "BRL"} for k, n, m, s, d in food]}]
+    return page('/precos/', 'Preços da 24AGÁ · Atendente com IA no WhatsApp por R$ 197 por ano', 'Planos e valores da 24AGÁ: atendente com IA no WhatsApp para clínicas, empresas e restaurantes. Plano anual de R$ 197, sem comissão. Teste grátis.',
+                'Preços e planos', 'Preço fixo, sem comissão por venda ou pedido. Teste grátis antes de decidir.', body, crumbs=[('Início', '/'), ('Preços', None)], ld=ld, src='precos',
                 scripts='<script src="/precos.js?v=2"></script>')
 
 def comparativos():
