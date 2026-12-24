@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>24AGÁ · Atendente com IA no WhatsApp por R$ 197 por ano</title>
+<title>24AGÁ · Atendente com IA no WhatsApp: R$ 197 por ano ou R$ 37,99 por mês</title>
 <!-- HOMOLOGAÇÃO: página não publicada e fora dos buscadores até a aprovação do Tiago -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Uma atendente com inteligência artificial no WhatsApp da sua empresa, 24 horas por dia. Plano anual de R$ 197 com 100 mensagens de IA incluídas.">
+<meta name="description" content="Uma atendente com inteligência artificial no WhatsApp da sua empresa, 24 horas por dia. Plano anual de R$ 197 ou mensal de R$ 37,99, com 100 mensagens de IA incluídas.">
 <meta name="theme-color" content="#0A0A0A">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,8 +77,9 @@ section{padding:84px 0;scroll-margin-top:64px}
 .segbox{margin-top:18px;background:var(--k);color:#fff;border-radius:18px;padding:24px;border-left:6px solid var(--r)}
 .segbox h3{font-size:20px;margin-bottom:8px}.segbox ul{margin:8px 0 0;padding-left:18px;color:#ddd}
 /* preço */
-.price{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
-@media(max-width:860px){.price{grid-template-columns:1fr}}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.plan .de{color:var(--m);font-size:14px;margin-top:6px}.plan .de s{opacity:.8}.plan .off{display:inline-block;background:#E8F8EE;color:#0F6B35;font-weight:700;font-size:12px;border-radius:999px;padding:3px 9px;margin-left:6px}
+@media(max-width:860px){.price{grid-template-columns:1fr}.price .plan.hl{order:-1}}
 .plan{border:1px solid var(--l);border-radius:22px;padding:28px;background:#fff;display:flex;flex-direction:column}
 .plan.hl{border:2px solid var(--r);box-shadow:0 20px 60px rgba(34,197,94,.12)}
 .plan .tag{align-self:flex-start;background:var(--r);color:#04140A;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px;margin-bottom:12px}
@@ -106,7 +107,8 @@ details p{margin:10px 0 0;color:#444}
 .form label{display:block;font-size:13px;color:var(--m);margin:10px 0 5px}
 .form input,.form select{width:100%;border:1px solid var(--l);background:var(--z);border-radius:12px;padding:13px;font-size:16px;font-family:inherit}
 .form input:focus,.form select:focus{outline:none;border-color:var(--r)}
-.opt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.opt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+@media(max-width:420px){.opt{grid-template-columns:1fr}}
 .opt label{margin:0;border:1.5px solid var(--l);border-radius:12px;padding:12px;cursor:pointer;color:var(--k);font-weight:700;font-size:14.5px}
 .opt label small{display:block;font-weight:500;color:var(--m);font-size:12.5px}
 .opt input{position:absolute;opacity:0;pointer-events:none;width:auto}
@@ -162,7 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h1 style="margin-top:14px">Sua empresa pode atender, vender e conquistar clientes <em>24 horas por dia</em>, mesmo quando você está ocupado.</h1>
     <p>A 24AGÁ coloca uma assistente com IA no WhatsApp da sua empresa. Ela responde na hora, entende áudio, lê fotos e documentos, passa preços, anota pedidos e agenda horários, sempre com as informações que você aprovou.</p>
     <div class="cta"><a class="btn red" href="#comprar">Quero a minha por R$ 197/ano</a><a class="btn ghost" href="#demo" data-wa>Ver funcionando no WhatsApp</a></div>
-    <div class="mini">Plano anual, sem mensalidade · 100 mensagens de IA incluídas · Pix à vista ou cartão em até 4x</div>
+    <div class="mini">Anual R$ 197 (Pix ou até 4x) ou mensal R$ 37,99 · 100 mensagens de IA incluídas</div>
   </div>
   <div class="phone" aria-label="Exemplo de conversa">
     <div class="bar"><div class="av">LM</div><div><div class="nm">Loja da Marina</div><div class="on">online agora</div></div></div>
@@ -257,7 +259,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div>Chama a equipe quando precisa</div><div>CRM com etapas de cada cliente</div><div>Relatórios e horários de pico</div>
     <div>Painel no celular e no computador</div><div>Equipe com acesso ao painel</div><div>Resumo semanal no seu WhatsApp</div>
   </div>
-  <div class="incbar"><div><small style="color:#bbb">Plano anual com 100 mensagens de IA para começar</small><br><b>R$ 197 <i>por ano</i></b></div><a class="btn red" href="#comprar">Quero a minha</a></div>
+  <div class="incbar"><div><small style="color:#bbb">Com 100 mensagens de IA para começar</small><br><b>R$ 197 <i>por ano</i></b> <small style="color:#bbb">ou R$ 37,99 por mês</small></div><a class="btn red" href="#comprar">Quero a minha</a></div>
 </div></section>
 
 <section class="dark" id="demo"><div class="wrap">
@@ -276,15 +278,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="alt" id="preco"><div class="wrap">
   <span class="eyebrow">Preço</span>
-  <h2>Um pagamento por ano. Sem mensalidade.</h2>
-  <p class="lead">Você paga o plano uma vez por ano e usa créditos de IA conforme o seu movimento. Recarrega só quando precisar.</p>
+  <h2>Anual ou mensal. Você escolhe.</h2>
+  <p class="lead">O anual é pago uma vez e sai mais barato. O mensal cabe no bolso de quem quer começar aos poucos. Nos dois, você usa créditos de IA conforme o seu movimento e recarrega só quando precisar.</p>
   <div class="price">
-    <div class="plan"><h3>Plano anual</h3><div class="v">R$ 197<small> /ano</small></div><div class="eq">menos de R$ 17 por mês · Pix à vista ou até 4x no cartão</div>
+    <div class="plan"><h3>Plano mensal</h3><div class="de">Preço de tabela <s>R$ 126,63</s><span class="off">70% off</span></div><div class="v">R$ 37,99<small> /mês</small></div><div class="eq">Pix ou cartão, todo mês · sem fidelidade</div>
       <ul><li>Assistente com IA no seu WhatsApp, 24 horas</li><li>100 mensagens de IA incluídas para começar</li><li>Painel no celular e no computador</li><li>Conversas, contatos, agenda, pedidos e relatórios</li><li>Áudio, fotos e documentos</li><li>Configuração guiada, você mesmo faz</li></ul>
-      <a class="btn dark" href="#comprar" data-plan="plano">Quero o plano anual</a></div>
-    <div class="plan hl"><span class="tag">Mais escolhido por quem não tem tempo</span><h3>Plano anual + implementação assistida</h3><div class="v">R$ 394<small> no 1º ano</small></div><div class="eq">R$ 197 do plano + R$ 197 da implementação (pagamento único)</div>
+      <a class="btn dark" href="#comprar" data-plan="plano_mensal">Quero o mensal</a></div>
+    <div class="plan hl"><span class="tag">Recomendado · economize R$ 258,88</span><h3>Plano anual</h3><div class="de">Preço de tabela <s>R$ 656,67</s><span class="off">70% off</span></div><div class="v">R$ 197<small> /ano</small></div><div class="eq">menos de R$ 17 por mês · Pix à vista ou até 4x no cartão</div>
+      <ul><li>Assistente com IA no seu WhatsApp, 24 horas</li><li>100 mensagens de IA incluídas para começar</li><li>Painel no celular e no computador</li><li>Conversas, contatos, agenda, pedidos e relatórios</li><li>Áudio, fotos e documentos</li><li>Configuração guiada, você mesmo faz</li></ul>
+      <a class="btn red" href="#comprar" data-plan="plano">Quero o plano anual</a></div>
+    <div class="plan"><span class="tag">Para quem não tem tempo</span><h3>Plano anual + implementação assistida</h3><div class="v">R$ 394<small> no 1º ano</small></div><div class="eq">R$ 197 do plano + R$ 197 da implementação (pagamento único)</div>
       <ul><li>Tudo do plano anual</li><li>Videochamada agendada depois do pagamento</li><li>Nossa equipe configura com você</li><li>Importação de cardápio, catálogo ou serviços</li><li>Treino da IA com as perguntas do seu negócio</li><li>Conexão do WhatsApp e testes juntos</li><li>Você recebe tudo rodando e explicado</li></ul>
-      <a class="btn red" href="#comprar" data-plan="plano_implantacao">Quero com implementação</a></div>
+      <a class="btn dark" href="#comprar" data-plan="plano_implantacao">Quero com implementação</a></div>
   </div>
   <div class="credits"><table>
     <tr><th>Recarga de créditos</th><th class="r">Créditos</th><th class="r">Respostas comuns (aprox.)</th></tr>
@@ -305,7 +310,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <details><summary>Quanto vou gastar de créditos por mês?</summary><p>Depende do seu movimento. Se a IA der 300 respostas comuns no mês, são cerca de 300 créditos (R$ 30). Você acompanha no painel e recarrega quando quiser.</p></details>
   <details><summary>E se eu não souber configurar?</summary><p>O painel te guia passo a passo. Se preferir, escolha a implementação assistida e nossa equipe faz junto com você.</p></details>
   <details><summary>Posso desistir?</summary><p>Sim. Em compras online, você pode desistir em até 7 dias e recebe o valor de volta, conforme o Código de Defesa do Consumidor.</p></details>
-  <details><summary>O que acontece depois de 12 meses?</summary><p>Você renova o plano anual para continuar. Avisamos antes do vencimento. Os créditos que sobrarem continuam com você enquanto a licença estiver ativa.</p></details>
+  <details><summary>Qual a diferença entre o mensal e o anual?</summary><p>É a mesma 24AGÁ, com tudo incluído. No mensal você paga R$ 37,99 todo mês (Pix ou cartão) e pode parar quando quiser. No anual você paga R$ 197 uma vez (Pix ou até 4x no cartão) e economiza R$ 258,88 no ano em comparação com 12 meses do mensal. A implementação assistida é oferecida junto com o anual.</p></details>
+  <details><summary>O que acontece depois de 12 meses?</summary><p>No anual, você renova para continuar; avisamos antes do vencimento. No mensal, a cobrança chega todo mês no seu e-mail e no WhatsApp. Os créditos que sobrarem continuam com você enquanto o plano estiver ativo.</p></details>
 </div></section>
 
 <section class="dark" id="comprar"><div class="wrap buy">
@@ -318,8 +324,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <form class="form" id="f" autocomplete="on">
     <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="opt">
-      <label><input type="radio" name="k" value="plano">Plano anual<small>R$ 197</small></label>
-      <label><input type="radio" name="k" value="plano_implantacao" checked>Com implementação<small>R$ 394</small></label>
+      <label><input type="radio" name="k" value="plano_mensal">Mensal<small>R$ 37,99/mês</small></label>
+      <label><input type="radio" name="k" value="plano" checked>Anual<small>R$ 197/ano</small></label>
+      <label><input type="radio" name="k" value="plano_implantacao">Anual + implementação<small>R$ 394</small></label>
     </div>
     <label for="nome">Seu nome</label><input id="nome" required autocomplete="name">
     <label for="empresa">Nome da empresa</label><input id="empresa" required autocomplete="organization">
@@ -398,7 +405,7 @@ $('f').onsubmit = async e => {
   function calc(){var A=+a.value,B=+b.value,C=+c.value,v=A*4.3*(C/10)*B;
     document.getElementById('cA').textContent=A;document.getElementById('cB').textContent=brl(B);document.getElementById('cC').textContent=C+' de cada 10';
     document.getElementById('cOut').textContent=brl(v);
-    document.getElementById('cCmp').textContent=v>0?'O plano custa R$ 197 por ano, menos de R$ 17 por mês.':'';}
+    document.getElementById('cCmp').textContent=v>0?'O plano anual custa R$ 197 (menos de R$ 17 por mês). O mensal, R$ 37,99.':'';}
   [a,b,c].forEach(function(x){x.oninput=calc});calc();
 })();
 </script>

@@ -14,7 +14,7 @@ WA = src[src.index('<a class="waf"'):]; SVG = WA[WA.index('<svg'):WA.index('</a>
 COMMON_FAQ = [('Preciso trocar meu número de WhatsApp?', 'Não. A 24AGÁ conecta no número que você já usa, por QR Code, e o WhatsApp continua funcionando normal no seu celular.'),
               ('E se eu quiser responder pessoalmente?', 'É só responder pelo próprio WhatsApp ou pelo app: a IA sai daquela conversa na hora. Depois você devolve para ela com um toque.'),
               ('Ela entende áudio?', 'Sim. Ela ouve os áudios dos clientes e responde por texto.'),
-              ('Tem fidelidade?', 'O plano é anual, pago uma vez, sem mensalidade. Nas compras online você pode desistir em até 7 dias. O teste grátis não tem compromisso nenhum.')]
+              ('Tem fidelidade?', 'No mensal (R$ 37,99), não: você para quando quiser. No anual (R$ 197), você paga uma vez pelos 12 meses. Nas compras online você pode desistir em até 7 dias. O teste grátis não tem compromisso nenhum.')]
 
 def page(d):
     k, seg = d['path'], d['seg']; T = f'https://app.24aga.com.br/teste.html?segmento={seg}'
@@ -73,7 +73,7 @@ def page(d):
   <div class="cta-in">{cta('cta-como', '🚀 Conectar meu WhatsApp e testar grátis')}{sub}</div></div></section>
 <section id="planos" style="padding-top:0"><div class="in"><div class="center"><span class="k">Planos</span><h2>Menos que um funcionário. Trabalha 24 horas.</h2><p class="sub">Um ou dois clientes a mais por mês já pagam o ano inteiro. Veja todos os detalhes em <a href="/precos/">preços</a>.</p></div>
   <div class="plans" style="max-width:780px;margin-left:auto;margin-right:auto;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-    <div class="plan"><h3>Plano anual</h3><div class="pr">R$ 197<small>/ano</small></div><p class="who">Menos de R$ 17 por mês · Pix ou até 4x no cartão</p><ul><li>Atendente com IA no WhatsApp 24h</li><li>Entende áudio, fotos e documentos</li><li>Agenda, lembretes e confirmação</li><li>Follow-up automático</li><li>Pix na conversa</li><li>100 mensagens de IA para começar</li></ul><a class="btn dark" href="/nova/#comprar" data-ev="plan-anual">Quero o plano anual</a></div>
+    <div class="plan"><h3>Plano anual</h3><div class="pr">R$ 197<small>/ano</small></div><p class="who">Menos de R$ 17 por mês · Pix ou até 4x no cartão<br>Prefere pagar por mês? Plano mensal de R$ 37,99</p><ul><li>Atendente com IA no WhatsApp 24h</li><li>Entende áudio, fotos e documentos</li><li>Agenda, lembretes e confirmação</li><li>Follow-up automático</li><li>Pix na conversa</li><li>100 mensagens de IA para começar</li></ul><a class="btn dark" href="/nova/#comprar" data-ev="plan-anual">Quero o plano anual</a></div>
     <div class="plan top"><h3>Anual + implementação</h3><div class="pr">R$ 394<small> no 1º ano</small></div><p class="who">R$ 197 do plano + R$ 197 da implementação (uma vez)</p><ul><li>Tudo do plano anual</li><li>Videochamada com a nossa equipe</li><li>Cadastro dos seus serviços e preços</li><li>Treino da IA com as perguntas do seu negócio</li><li>Conexão do WhatsApp e testes juntos</li></ul><a class="btn pri" href="/nova/#comprar" data-ev="plan-anual-impl">Quero com implementação</a></div>
   </div><div class="trial"><div><b>Teste grátis antes de decidir</b><p>A IA responde até 100 mensagens e ouve até 5 áudios dos seus clientes. Sem cartão.</p></div>{cta('cta-trial', 'Começar teste grátis →', 'btn')}</div></div></section>
 <section style="padding-top:0"><div class="in"><div class="center"><span class="k">Dúvidas</span><h2>Perguntas frequentes</h2></div><div class="faq">{faq}</div>
