@@ -77,5 +77,6 @@ fbq('init','1773671088100425');fbq('track','PageView');
 document.querySelectorAll('a.o').forEach(function(a){if(has){var p=new URLSearchParams(q);if(!p.get('utm_campaign')||p.get('utm_campaign')==='geral')p.set('utm_campaign',a.dataset.k);a.href=a.getAttribute('href')+'?'+p.toString();}
 a.addEventListener('click',function(){try{fbq('trackCustom','EscolheuNegocio',{negocio:a.dataset.k});}catch(e){}});});})();
 </script>
+<script src="/cookies.js" defer></script>
 </body>
 </html>

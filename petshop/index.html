@@ -194,7 +194,7 @@ document.querySelectorAll('a[href^="https://app.24aga.com.br/teste.html"]').forE
 </script>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1773671088100425'); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name:'pagina-petshop' });
+try{if(localStorage.getItem('24h.cookies')==='nao')fbq('consent','revoke')}catch(e){}fbq('init', '1773671088100425'); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name:'pagina-petshop' });
 const PRICE = new Proxy({}, { get: (_, k) => { try { return P24.get(String(k).slice(5)).monthly; } catch (e) { return 0; } } });
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-ev]'); if (!a) return; const ev = a.dataset.ev;
@@ -205,5 +205,6 @@ document.addEventListener('click', e => {
 }, true);
 </script>
 <script src="/utm.js?v=1"></script>
+<script src="/cookies.js" defer></script>
 </body>
 </html>

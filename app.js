@@ -197,7 +197,7 @@ const PLANS24 = [
   { k:'premium', name:'Premium', price:1197, impl:3800, who:'Clínica maior ou com mais de uma unidade', feats:['Tudo do Profissional','Até 2.000 conversas/mês','Follow-up de propostas, faltas e inativos','Campanhas de reativação de pacientes','Várias salas, profissionais e unidades','Usuários ilimitados · suporte prioritário'] },
 ];
 const IMPL24 = {
-  essencial:['Conexão do WhatsApp oficial','Cadastro de até 10 serviços e valores','Treinamento da IA: tom de voz, dúvidas frequentes e regras','1 hora de treinamento da equipe'],
+  essencial:['Conexão do WhatsApp da clínica','Cadastro de até 10 serviços e valores','Treinamento da IA: tom de voz, dúvidas frequentes e regras','1 hora de treinamento da equipe'],
   profissional:['Tudo do Essencial','Até 30 serviços e importação da lista de pacientes','Modelos de proposta com a sua marca','2 horas de treinamento · 30 dias de ajuste fino da IA'],
   premium:['Tudo do Profissional','Várias profissionais, salas e unidades','Roteiros de pós-atendimento e campanha de reativação','Acompanhamento semanal no 1º mês'],
 };
@@ -240,7 +240,7 @@ function pitchView() {
           <button class="btn caps" data-a="go" data-r="assistente">${ic('play')} Ver a IA funcionando</button>
           <button class="btn caps" data-a="scrollTo" data-t="planos">Ver planos e valores</button>
         </div>
-        <div class="seal">${ic('shield')} WhatsApp oficial da Meta · dados no Brasil · você aprova cada agendamento</div>
+        <div class="seal">${ic('shield')} No WhatsApp que você já usa · dados no Brasil · você aprova cada agendamento</div><div class="seg-links">Não é clínica? <a href="/food/">🍔 Restaurante e delivery</a><a href="/business/">🛍️ Loja e empresa</a></div>
       </div>
       <div class="hero-phone" aria-hidden="true">
         <div class="phone"><div class="ph-h">${esc(n.clinic.toUpperCase())} · ASSISTENTE 24AGÁ</div><div class="ph-b">
@@ -282,7 +282,7 @@ function pitchView() {
       </div>
       <div class="note dark-note">Assuntos de saúde, reações, fotos, doses e diagnósticos <b>nunca</b> são respondidos pela IA: ela passa na hora para a equipe, com prioridade. A 24AGÁ organiza e encaminha; a conduta é sempre do profissional.</div>
       <div class="row" style="margin-top:18px"><button class="btn primary" data-a="go" data-r="assistente">${ic('play')} Ver a simulação completa</button><button class="btn ghost-l" data-a="startTour">Tour de 6 minutos</button></div>
-      <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="como">🚀 Ver funcionando no meu WhatsApp · grátis</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
+      
     </div></section>
 
     <section class="band" id="followup"><div class="wrap">
@@ -297,7 +297,7 @@ function pitchView() {
       </div>
       <div class="hyp" style="margin-top:22px">${['Etapas e textos que você escolhe: minutos, horas ou dias','Não envia à noite nem em dia fechado: espera a abertura','Para quando o paciente responde, agenda ou pede PARAR','Começa sozinho: conversa parada, sem agendamento, proposta sem resposta ou falta','IA personaliza com o serviço de interesse do paciente','Nunca faz follow-up de assunto de saúde'].map(t => `<div>${ic('check')}<span>${t}</span></div>`).join('')}</div>
       <div class="row" style="margin-top:20px"><button class="btn primary" data-a="go" data-r="followup">${ic('play')} Ver o follow-up funcionando</button></div>
-      <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="followup">🚀 Quero esse follow-up na minha clínica · testar grátis</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
+      
     </div></section>
 
     <section class="band ivory" id="nichos"><div class="wrap">
@@ -321,7 +321,7 @@ function pitchView() {
       <h2>Atendimento, agenda, funil e propostas na mesma plataforma.</h2>
       <p class="lead">Toque em um cartão para ver a tela na demonstração.</p>
       <div class="sol">${sol.map(([i,t,d,r]) => `<button data-a="go" data-r="${r}">${ic(i)}<h4>${t}</h4><p>${d}</p><span class="go">Ver na demonstração ${ic('arrow')}</span></button>`).join('')}</div>
-      <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="solucao">🚀 Começar meu teste grátis</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
+      
     </div></section>
 
     <section class="band light" id="planos"><div class="wrap">
@@ -339,7 +339,7 @@ function pitchView() {
       <div class="trial24"><div><b>Teste grátis antes de decidir</b><span>A IA atende no WhatsApp da sua clínica: até 100 respostas e 5 áudios, sem cartão.</span></div><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="planos">Começar teste grátis</a></div>
       <div class="pnotes">
         <div>${ic('check')}<span><b>Incluído na mensalidade:</b> IA, servidor, banco de dados no Brasil, lembretes de consulta, notificações, suporte e atualizações.</span></div>
-        <div>${ic('wallet')}<span><b>Pago direto à Meta, só se usar:</b> mensagens de campanha em massa (cerca de R$ 0,35 cada). Responder quem chamou primeiro não tem custo na Meta.</span></div>
+        <div>${ic('wallet')}<span><b>Sem custo por mensagem no WhatsApp:</b> a conexão é pelo QR Code, no número que você já usa. Para proteger o número, não fazemos disparo em massa.</span></div>
         <div>${ic('cal')}<span>Conversa extra além do limite: R$ 0,50. Pagamento anual: 2 meses grátis. Contrato mínimo de 6 meses.</span></div>
       </div>
       <div class="row" style="margin-top:18px"><a class="btn" href="proposta-24aga.pdf" target="_blank" rel="noopener">${ic('doc')} Baixar a proposta em PDF</a></div>
@@ -359,8 +359,8 @@ function pitchView() {
     <section class="band light" id="seguranca"><div class="wrap">
       <span class="eyebrow">Segurança e LGPD</span>
       <h2>Dados de saúde tratados com o cuidado que exigem.</h2>
-      <div class="hyp">${['Cada clínica com os dados separados e acesso só com login','Servidores com dados no Brasil e cópia de segurança diária','WhatsApp oficial da Meta: sem risco de bloqueio por ferramenta pirata','A IA não recebe informações clínicas e não dá diagnóstico','Contrato com cláusula de proteção de dados (LGPD)','Textos da IA sem promessa de resultado, dentro das regras dos conselhos'].map(t => `<div>${ic('shield')}<span>${t}</span></div>`).join('')}</div>
-      <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="seguranca">🚀 Testar com segurança · grátis</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
+      <div class="hyp">${['Cada clínica com os dados separados e acesso só com login','Servidores com dados no Brasil e cópia de segurança diária','WhatsApp conectado no número da clínica, com cuidados contra bloqueio (sem disparo em massa)','A IA não recebe informações clínicas e não dá diagnóstico','Contrato com cláusula de proteção de dados (LGPD)','Textos da IA sem promessa de resultado, dentro das regras dos conselhos'].map(t => `<div>${ic('shield')}<span>${t}</span></div>`).join('')}</div>
+      
     </div></section>
 
     <section class="band" id="duvidas"><div class="wrap narrow">
@@ -368,7 +368,7 @@ function pitchView() {
       <h2>Perguntas que toda clínica faz.</h2>
       <div class="faq">${[
         ['A IA pode falar algo errado para o paciente?','Ela só usa os textos que a clínica aprovou e segue regras fixas: não dá diagnóstico, não indica tratamento e não promete resultado. Todo agendamento passa pela sua aprovação, e qualquer assunto de saúde vai direto para a equipe.'],
-        ['Preciso trocar meu número de WhatsApp?','Não. Conectamos o número da clínica à API oficial da Meta na implantação. Seus pacientes continuam falando com o mesmo número.'],
+        ['Preciso trocar meu número de WhatsApp?','Não. Conectamos o número que a clínica já usa, lendo um QR Code, como um aparelho a mais. Seus pacientes continuam falando com o mesmo número.'],
         ['E se o paciente quiser falar com uma pessoa?','A conversa passa para a equipe na hora, com todo o histórico. Fora do horário, a IA avisa quando a equipe retorna.'],
         ['Quanto tempo leva para começar?','Depois da assinatura, a implantação leva de 7 a 15 dias: conexão do WhatsApp, cadastro dos serviços, treinamento da IA e da equipe.'],
         ['O follow-up não vai incomodar meus pacientes?','Não. Você escolhe quantas mensagens e de quanto em quanto tempo. A 24AGÁ não envia à noite nem em dia fechado, para quando o paciente responde ou agenda e respeita quem pede PARAR.'],
@@ -420,7 +420,7 @@ const IC_WA = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="f
 function nextStepsModal() {
   openModal(`${mHead('Como contratar','Nenhum pagamento é feito por aqui.')}
   <div class="mb"><div class="timeline-v">
-    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Essencial, Profissional ou Premium, com contrato e política de privacidade (LGPD).'],['Implantação (7 a 15 dias)','Conexão do WhatsApp oficial, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
+    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Essencial, Profissional ou Premium, com contrato e política de privacidade (LGPD).'],['Implantação (7 a 15 dias)','Conexão do WhatsApp da clínica, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
       .map(([t,d])=>`<div><b>${t}</b><small>${d}</small></div>`).join('')}
   </div></div>
   <div class="mf"><button class="btn" data-a="closeModal">Fechar</button><button class="btn primary" data-a="scrollTo" data-t="contato">Falar com a equipe</button></div>`);

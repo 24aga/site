@@ -21,10 +21,12 @@
   function utm() { var u = {}; K.forEach(function (k) { if (o[k]) u[k] = o[k]; }); return u; }
 
   !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  try{if(localStorage.getItem('24h.cookies')==='nao')fbq('consent','revoke')}catch(e){}
   fbq('init', PIXEL, { external_id: vid });
 
   var sentOnce = {};
   function send(nome, id, params, extra) {
+    try { if (localStorage.getItem('24h.cookies') === 'nao') return; } catch (e) {}
     try { fbq('trackSingle', PIXEL, nome, params || {}, { eventID: id }); } catch (e) {}
     var body = { v: vid, ref: ref, pagina: location.pathname, url: location.href.slice(0, 300), utm: utm(), fbclid: o.fbclid || '', fbc: fbc(), fbp: cookie('_fbp'), ev: { nome: nome, id: id } };
     if (extra) for (var k in extra) body[k] = extra[k];

@@ -811,3 +811,5 @@ body:has(.tour) .waf,body:has(.overlay) .waf,body:has(.drawer) .waf{display:none
   .hide-sm{display:none!important}
   .trialbar{display:flex;position:fixed;left:12px;right:84px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:40;justify-content:center;align-items:center;background:#1F5BFF;color:#fff;font-weight:700;font-size:15px;border-radius:14px;padding:14px 12px;text-decoration:none;box-shadow:0 10px 30px rgba(31,91,255,.45)}
 }
+
+.seg-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px;font-size:13px;color:var(--band-muted)}.seg-links a{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--band-line,#1C2438);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}.seg-links a:hover{color:var(--gold-l)}

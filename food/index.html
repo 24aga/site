@@ -190,7 +190,8 @@ footer{padding:30px 0 90px;color:var(--muted);font-size:13px;text-align:center}
     <div class="feat"><span class="em">🍔</span><b>Opções como nos apps grandes</b><p>Tamanho, ponto da carne, sabores e adicionais com preço. O total soma sozinho.</p></div>
     <div class="feat"><span class="em">⭐</span><b>Destaques e busca</b><p>Carrossel com os campeões de venda, categorias e busca para o cliente achar rápido.</p></div>
     <div class="feat"><span class="em">🛎️</span><b>Painel de pedidos</b><p>Pedido com número, itens, observações, endereço e troco. Aceite com um toque.</p></div>
-    <div class="feat"><span class="em">👨‍🍳</span><b>Tela da cozinha + comanda</b><p>Pedidos aceitos em cartões grandes e impressão de comanda (térmica 80 mm ou comum).</p></div>
+    <div class="feat"><span class="em">👨‍🍳</span><b>Tela da cozinha + comanda</b><p>Pedidos aceitos em cartões grandes e impressão automática da comanda em qualquer bobina (48, 58, 80 mm e outras) ou impressora comum.</p></div>
+    <div class="feat"><span class="em">💳</span><b>Cobrança na maquininha</b><p>Conecte sua conta Mercado Pago e mande o valor do pedido direto para a maquininha Point. Quando o cliente paga, o pedido fica marcado como pago.</p></div>
     <div class="feat"><span class="em">🤖</span><b>IA que anota pedidos</b><p>No plano com IA, ela atende no WhatsApp 24h, entende áudio, mostra o total e confirma o pedido.</p></div>
   </div>
 
@@ -281,7 +282,7 @@ document.addEventListener('p24', () => { ['resto_ia','resto_ia_pro','resto_ia_ma
 </script>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1773671088100425'); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name:'pagina-food' });
+try{if(localStorage.getItem('24h.cookies')==='nao')fbq('consent','revoke')}catch(e){}fbq('init', '1773671088100425'); fbq('track', 'PageView'); fbq('track', 'ViewContent', { content_name:'pagina-food' });
 const FPRICE = { 'plan-gratis':0, 'plan-delivery':97, 'plan-ia':197 };
 document.addEventListener('click', e => {
   const a = e.target.closest('[data-ev]'); if (!a) return; const ev = a.dataset.ev, href = a.getAttribute('href') || '';
@@ -305,5 +306,6 @@ document.addEventListener('click', e => {
 })();
 </script>
 <script src="/utm.js?v=1"></script>
+<script src="/cookies.js" defer></script>
 </body>
 </html>
