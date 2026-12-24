@@ -371,7 +371,7 @@ $('f').onsubmit = async e => {
   const v = id => $(id).value.trim();
   try {
     const C = window.com24, ev = C ? C.checkoutId() : null; // mesmo ID no Pixel e no servidor (deduplicação)
-    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ hp: v('hp'), kind: document.querySelector('input[name=k]:checked').value, nome: v('nome'), empresa: v('empresa'), segmento: v('segmento'), whatsapp: v('whatsapp'), email: v('email'), cidade: v('cidade'), v: C ? C.vid : null, ev }) });
+    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ hp: v('hp'), kind: document.querySelector('input[name=k]:checked').value, nome: v('nome'), empresa: v('empresa'), segmento: v('segmento'), whatsapp: v('whatsapp'), email: v('email'), cidade: v('cidade'), v: C ? C.vid : null, ev, parceiro: (() => { try { return localStorage.getItem('24h.parceiro') || ''; } catch (x) { return ''; } })() }) });
     const j = await r.json();
     if (!r.ok || j.error) throw new Error(j.error || 'Não foi possível continuar agora.');
     if (C && ev) { C.checkout(ev, j.amount); await new Promise(ok => setTimeout(ok, 350)); }
@@ -402,6 +402,10 @@ $('f').onsubmit = async e => {
   [a,b,c].forEach(function(x){x.oninput=calc});calc();
 })();
 </script>
+<script>/* link de parceiro: 24aga.com.br/nova/?parceiro=CODIGO (guardado por 90 dias, igual ao resto do site) */
+(function () { try { const c = (new URLSearchParams(location.search).get('parceiro') || '').trim().toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+  if (c) { localStorage.setItem('24h.parceiro', c); localStorage.setItem('24h.parceiro.at', String(Date.now())); }
+  else if (Date.now() - Number(localStorage.getItem('24h.parceiro.at') || 0) > 90 * 864e5) localStorage.removeItem('24h.parceiro'); } catch (e) {} })();</script>
 <script src="../com.js?v=2"></script>
 <script src="/cookies.js" defer></script>
 </body>
