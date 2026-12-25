@@ -326,12 +326,12 @@ function pitchView() {
 
     <section class="band light" id="planos"><div class="wrap">
       <span class="eyebrow">Plano e valores</span>
-      <h2>Anual ou mensal. Você escolhe.</h2>
-      <p class="lead">A atendente com IA no WhatsApp da sua clínica por R$ 197 por ano (menos de R$ 17 por mês) ou R$ 37,99 no plano mensal. Prefere receber tudo pronto? Nossa equipe faz a implementação com você.</p>
+      <h2>Plano anual com 70% de desconto.</h2>
+      <p class="lead">A atendente com IA no WhatsApp da sua clínica por R$ 197 por ano (de R$ 656,67, 70% de desconto), à vista no Pix ou cartão, ou em até 3x no cartão. Prefere receber tudo pronto? Nossa equipe faz a implementação com você.</p>
       <div class="pricing"><div class="price">
         <h4>Plano anual</h4><p class="who">Você mesmo configura, com o painel guiando passo a passo</p>
         <div class="pv"><b>R$ 197</b><span>/ano</span></div>
-        <div class="impl">Pix à vista ou até 4x no cartão · menos de R$ 17 por mês<br>ou plano mensal de R$ 37,99</div>
+        <div class="impl">de R$ 656,67 · 70% off · menos de R$ 17 por mês<br>à vista no Pix ou cartão, ou até 3x no cartão</div>
         <ul><li>${ic('check')}<span>Atendente com IA no WhatsApp, 24 horas</span></li><li>${ic('check')}<span>Entende áudio, fotos e documentos</span></li><li>${ic('check')}<span>Agenda, confirmação e lembrete de consulta</span></li><li>${ic('check')}<span>Follow-up de quem parou de responder</span></li><li>${ic('check')}<span>Funil de pacientes, relatórios e equipe no painel</span></li><li>${ic('check')}<span>100 mensagens de IA incluídas para começar</span></li></ul>
         <a class="btn wide" href="/nova/#comprar">Quero o plano anual</a><p class="xs" style="text-align:center;margin:8px 0 0;opacity:.75">Ou comece com o teste grátis</p></div><div class="price top"><span class="ribbon">Mais escolhido</span>
         <h4>Plano anual + implementação</h4><p class="who">Nossa equipe configura com você e entrega rodando</p>
@@ -375,7 +375,7 @@ function pitchView() {
         ['Quanto tempo leva para começar?','Sozinho, você liga no mesmo dia: o painel guia passo a passo. Com a implementação, nossa equipe configura com você por videochamada e entrega rodando em poucos dias.'],
         ['O follow-up não vai incomodar meus pacientes?','Não. Você escolhe quantas mensagens e de quanto em quanto tempo. A 24AGÁ não envia à noite nem em dia fechado, para quando o paciente responde ou agenda e respeita quem pede PARAR.'],
         ['Funciona no celular?','Sim. Agenda, aprovações e conversas funcionam no celular e no computador, sem precisar baixar nada na loja.'],
-        ['Tem fidelidade?','No mensal, não: são R$ 37,99 por mês e você para quando quiser. No anual, você paga uma vez (Pix ou até 4x) pelos 12 meses. Nas compras online você pode desistir em até 7 dias e recebe o valor de volta.'],
+        ['Tem fidelidade?','Não. No plano anual (R$ 197) você paga uma vez pelos 12 meses, no Pix à vista ou em até 3x no cartão. Nas compras online você pode desistir em até 7 dias e recebe o valor de volta.'],
       ].map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
       <div class="cta24"><a class="btn primary caps" href="https://app.24aga.com.br/teste.html" data-trial="duvidas">🚀 Ainda com dúvida? Teste grátis, sem cartão</a><span>Sem cartão · a IA responde até 100 mensagens grátis</span></div>
     </div></section>
@@ -390,7 +390,7 @@ function pitchView() {
         <div class="grid2"><div class="field"><label for="ld-w">WhatsApp</label><input class="input" id="ld-w" required inputmode="tel" autocomplete="tel" placeholder="(65) 99999-9999"></div>
         <div class="field"><label for="ld-ci">Cidade</label><input class="input" id="ld-ci" autocomplete="address-level2"></div></div>
         <div class="grid2"><div class="field"><label for="ld-s">Segmento</label><select class="input" id="ld-s">${NICHE_KEYS.map(k => `<option value="${k}" ${k===nk?'selected':''}>${esc(NICHES[k].label)}</option>`).join('')}</select></div>
-        <div class="field"><label for="ld-p">Plano de interesse</label><select class="input" id="ld-p"><option value="anual">Plano anual · R$ 197/ano</option><option value="mensal">Plano mensal · R$ 37,99/mês</option><option value="anual_implementacao">Plano anual + implementação · R$ 394</option><option value="indefinido">Ainda não sei</option></select></div></div>
+        <div class="field"><label for="ld-p">Plano de interesse</label><select class="input" id="ld-p"><option value="anual">Plano anual · R$ 197/ano</option><option value="anual_implementacao">Plano anual + implementação · R$ 394</option><option value="indefinido">Ainda não sei</option></select></div></div>
         <label class="consent"><input type="checkbox" id="ld-ok" required> Autorizo a 24AGÁ a me chamar no WhatsApp sobre a 24AGÁ e li a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</label>
         <button class="btn primary caps wide">Quero a 24AGÁ na minha clínica</button>
         <p class="xs" style="text-align:center;margin:10px 0 0">Prefere testar sozinho? <a href="https://app.24aga.com.br/teste.html" data-trial="form"><b>Crie seu teste grátis em 2 minutos →</b></a></p>
@@ -422,7 +422,7 @@ const IC_WA = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" style="f
 function nextStepsModal() {
   openModal(`${mHead('Como contratar','Nenhum pagamento é feito por aqui.')}
   <div class="mb"><div class="timeline-v">
-    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Plano anual de R$ 197 (com ou sem implementação) ou mensal de R$ 37,99, e política de privacidade (LGPD).'],['Implementação (poucos dias)','Conexão do WhatsApp da clínica, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
+    ${[['Conversa de 20 minutos','Entendemos a rotina da clínica e mostramos a 24AGÁ com os seus serviços.'],['Escolha do plano','Plano anual de R$ 197 (com ou sem implementação), Pix ou até 3x no cartão, e política de privacidade (LGPD).'],['Implementação (poucos dias)','Conexão do WhatsApp da clínica, cadastro de serviços, treinamento da IA e da equipe.'],['A 24AGÁ começa a atender','Você acompanha tudo pelo painel e aprova os horários no celular.']]
       .map(([t,d])=>`<div><b>${t}</b><small>${d}</small></div>`).join('')}
   </div></div>
   <div class="mf"><button class="btn" data-a="closeModal">Fechar</button><button class="btn primary" data-a="scrollTo" data-t="contato">Falar com a equipe</button></div>`);
