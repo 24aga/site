@@ -10,6 +10,8 @@
     document.head.appendChild(st);
     var d = document.createElement('div'); d.id = 'ck24'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', 'Aviso de cookies');
     d.innerHTML = '<span>Usamos cookies para melhorar sua experiência e medir nossos anúncios. Saiba mais na <a href="/privacidade.html">Política de Privacidade</a>.</span><div class="b"><button type="button" class="no">Recusar</button><button type="button" class="ok">Aceitar</button></div>';
+    /* versão curta: só na página que define window.CK24_CURTO (hoje, a Partners) */
+    if (window.CK24_CURTO) { d.className = 'curto'; d.querySelector('span').innerHTML = 'Usamos cookies para medir anúncios. <a href="/privacidade.html">Privacidade</a>'; }
     d.querySelector('.ok').onclick = function () { try { localStorage.setItem('24h.cookies', 'ok'); } catch (e) {} try { window.fbq && fbq('consent', 'grant'); } catch (e) {} d.remove(); };
     d.querySelector('.no').onclick = function () { try { localStorage.setItem('24h.cookies', 'nao'); } catch (e) {} try { window.fbq && fbq('consent', 'revoke'); } catch (e) {} d.remove(); };
     document.body.appendChild(d);
