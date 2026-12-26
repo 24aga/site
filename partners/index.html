@@ -71,14 +71,31 @@ body.fechado .closed{display:block}body.fechado [data-grupo],body.fechado .bar{d
 /* celular com a IA atendendo */
 .phone-wrap{position:relative;display:flex;justify-content:center;padding:10px 0}
 .phone-wrap::before{content:"";position:absolute;inset:8% 6%;background:radial-gradient(closest-side,rgba(34,197,94,.35),transparent 70%);filter:blur(30px)}
-.phone{position:relative;width:min(320px,84vw);border-radius:44px;padding:11px;background:linear-gradient(160deg,#1E2636,#0B0F18);box-shadow:0 0 0 1px rgba(255,255,255,.1) inset,0 40px 80px -20px rgba(0,0,0,.8);transform:rotate(-2deg)}
-.screen{border-radius:34px;overflow:hidden;background:#0B141A}
-.wa-top{display:flex;align-items:center;gap:10px;padding:16px 14px 12px;background:#1F2C33}
-.av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#F472B6,#A855F7);display:grid;place-items:center;font:800 14px var(--fd);color:#fff}
-.wa-top b{display:block;font:600 14px var(--fb)}.wa-top small{font-size:12px;color:var(--g2)}
-.chat{padding:14px 12px 16px;display:flex;flex-direction:column;gap:8px;min-height:410px;background:#0B141A radial-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/18px 18px}
-.day{align-self:center;font-size:11px;color:#8696A0;background:#182229;padding:4px 10px;border-radius:8px;margin-bottom:2px}
-.msg{max-width:86%;padding:8px 10px 6px;border-radius:10px;font-size:13.5px;line-height:1.4;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
+.phone{position:relative;width:min(310px,80vw);aspect-ratio:9/19.3;border-radius:56px;padding:5px;
+  background:linear-gradient(145deg,#8E9096 0%,#3B3D42 18%,#1C1D21 45%,#4A4C52 75%,#9A9CA2 100%);
+  box-shadow:0 0 0 1px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.25),0 50px 100px -30px rgba(0,0,0,.9),0 30px 60px -30px rgba(34,197,94,.35);transform:rotate(-3deg)}
+.phone::before{content:"";position:absolute;inset:3px;border-radius:53px;background:#050505;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
+.btn-s{position:absolute;width:4px;border-radius:2px;background:linear-gradient(90deg,#2A2C30,#7C7E84,#2A2C30)}
+.bs1{left:-3px;top:17%;height:5%}.bs2{left:-3px;top:25%;height:9%}.bs3{left:-3px;top:36%;height:9%}.bs4{right:-3px;top:28%;height:13%}
+.screen{position:absolute;inset:11px;border-radius:46px;overflow:hidden;background:#0B141A;display:flex;flex-direction:column}
+.screen::after{content:"";position:absolute;inset:0;border-radius:46px;background:linear-gradient(125deg,rgba(255,255,255,.08) 0%,transparent 28%);pointer-events:none}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:31%;height:27px;border-radius:20px;background:#000;z-index:3;box-shadow:0 0 0 1px rgba(255,255,255,.04)}
+.island::after{content:"";position:absolute;right:11px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2B3A55,#05070C 70%)}
+.sbar{display:flex;justify-content:space-between;align-items:center;padding:15px 26px 6px 30px;font:600 13px/1 -apple-system,"SF Pro Text",var(--fb);color:#fff;background:#1F2C33;position:relative;z-index:2}
+.sbar .r{display:flex;gap:5px;align-items:center}.sbar svg{height:11px;width:auto}
+.wa-top{display:flex;align-items:center;gap:9px;padding:8px 12px 10px 6px;background:#1F2C33;position:relative;z-index:2}
+.wa-top .bk{color:#00A884;display:flex;align-items:center;font-size:13px}.wa-top .bk svg{width:22px;height:22px}
+.wa-top .ic2{margin-left:auto;display:flex;gap:18px;color:#E9EDEF}.wa-top .ic2 svg{width:20px;height:20px}
+.av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#F472B6,#A855F7);display:grid;place-items:center;font:800 13px var(--fd);color:#fff;flex:none}
+.wa-top b{display:block;font:600 14px/1.2 var(--fb);color:#E9EDEF;white-space:nowrap}.wa-top small{font-size:11.5px;color:#8696A0}
+.chat{flex:1;padding:12px 10px 10px;display:flex;flex-direction:column;justify-content:flex-end;gap:7px;overflow:hidden;background:#0B141A radial-gradient(rgba(255,255,255,.03) 1px,transparent 1px) 0 0/16px 16px}
+.wa-in{display:flex;align-items:center;gap:7px;padding:7px 8px 8px;background:#0B141A}
+.wa-in .f{flex:1;display:flex;align-items:center;gap:8px;background:#1F2C33;border-radius:20px;padding:8px 12px;color:#8696A0;font-size:13px}
+.wa-in .f svg,.wa-in .cam{width:19px;height:19px;color:#8696A0;flex:none}
+.wa-in .mic{width:38px;height:38px;border-radius:50%;background:#00A884;display:grid;place-items:center;flex:none}.wa-in .mic svg{width:18px;height:18px;color:#fff}
+.home{height:20px;background:#0B141A;display:flex;justify-content:center;align-items:center}.home::after{content:"";width:36%;height:5px;border-radius:3px;background:#fff;opacity:.85}
+.day{align-self:center;font-size:10.5px;color:#8696A0;background:#182229;padding:4px 10px;border-radius:8px;margin-bottom:2px}
+.msg{max-width:84%;padding:7px 9px 5px;border-radius:9px;font-size:12.6px;line-height:1.38;opacity:0;transform:translateY(8px);transition:opacity .4s,transform .4s}
 .msg.on{opacity:1;transform:none}
 .msg i{display:block;font-style:normal;font-size:10.5px;color:#8696A0;text-align:right;margin-top:2px}
 .in{align-self:flex-start;background:#202C33;border-top-left-radius:2px}
@@ -91,8 +108,8 @@ body.fechado .closed{display:block}body.fechado [data-grupo],body.fechado .bar{d
 .badge b{display:block;font:800 14px var(--fd)}.badge small{color:var(--mut);font-size:11.5px}
 .badge .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(34,197,94,.15);color:var(--g2);flex:none}
 .badge .ic svg{width:18px;height:18px}
-.b1{top:10%;left:-2%}.b2{bottom:8%;right:-2%}
-@media(max-width:520px){.b1{left:0;top:0}.b2{right:0;bottom:-18px}.phone-wrap{padding:24px 0 30px}}
+.b1{top:20%;left:-8%}.b2{bottom:1%;right:-8%}
+@media(max-width:520px){.b1{left:-2px;top:19%}.b2{right:-2px;bottom:0}.phone-wrap{padding:16px 0 24px}.badge{padding:8px 11px}.badge b{font-size:13px}}
 .ex{text-align:center;font-size:11.5px;color:var(--mut);margin-top:16px}
 
 /* faixa de segmentos */
@@ -223,8 +240,10 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
     <div class="live" data-live></div>
   </div>
   <div class="phone-wrap">
-    <div class="phone" aria-hidden="true"><div class="screen">
-      <div class="wa-top"><div class="av">C</div><div><b>Clínica Bem Estar</b><small>online</small></div></div>
+    <div class="phone" aria-hidden="true"><span class="btn-s bs1"></span><span class="btn-s bs2"></span><span class="btn-s bs3"></span><span class="btn-s bs4"></span><div class="screen">
+      <div class="island"></div>
+      <div class="sbar"><span>22:48</span><span class="r"><svg viewBox="0 0 18 12" fill="#fff"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12" fill="#fff"><path d="M8 2.5c2.3 0 4.4.9 6 2.4l1.2-1.3A10.3 10.3 0 008 .7C5.2.7 2.7 1.8.8 3.6L2 4.9a8.5 8.5 0 016-2.4zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.3-1.3A6.6 6.6 0 008 4.3c-1.8 0-3.5.7-4.7 1.8l1.3 1.3c.9-.8 2.1-1.3 3.4-1.3zM8 9.6l-1.9 1.9L8 13.4l1.9-1.9z"/></svg><svg viewBox="0 0 27 12"><rect x=".5" y=".5" width="23" height="11" rx="3.2" fill="none" stroke="#fff" opacity=".45"/><rect x="2" y="2" width="17" height="8" rx="2" fill="#fff"/><path d="M25 4v4c.8-.3 1.3-1 1.3-2s-.5-1.7-1.3-2z" fill="#fff" opacity=".45"/></svg></span></div>
+      <div class="wa-top"><span class="bk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></span><div class="av">C</div><div><b>Clínica Bem Estar</b><small>online</small></div><span class="ic2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M16 10l6-3v10l-6-3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg></span></div>
       <div class="chat" id="chat">
         <div class="day">HOJE · 22:47</div>
         <div class="msg in">Boa noite! Vocês atendem amanhã? Quanto fica uma limpeza de pele?<i>22:47</i></div>
@@ -233,6 +252,8 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
         <div class="typing" id="typ"><span></span><span></span><span></span></div>
         <div class="msg out">Agendado! Amanhã, às 14h30, com a Dra. Paula. Vou te mandar um lembrete pela manhã. Até lá!<i>22:48 ✓✓</i></div>
       </div>
+      <div class="wa-in"><div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5s1.3 1.8 3.5 1.8 3.5-1.8 3.5-1.8M9 10h.01M15 10h.01"/></svg>Mensagem</div><svg class="cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h3l2-2h6l2 2h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span class="mic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span></div>
+      <div class="home"></div>
     </div></div>
     <div class="badge b1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Respondeu na hora</b><small>às 22h47, com a clínica fechada</small></div></div>
     <div class="badge b2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Cliente agendado</b><small>sem ninguém da equipe</small></div></div>
