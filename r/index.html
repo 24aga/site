@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verificar representante · 24AGÁ Partners</title>
+<meta name="description" content="Confira se a pessoa é um representante autorizado da 24AGÁ.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#04060B">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#04060B;--card:#0A0F1A;--line:rgba(255,255,255,.09);--line2:rgba(255,255,255,.15);--fg:#F1F5FB;--mut:#94A0B8;--soft:#C7D0E0;--g:#22C55E;--g2:#4ADE80;--g3:#86EFAC;--r:#F87171;
+  --fd:"Montserrat","Avenir Next","Segoe UI",system-ui,sans-serif;--fb:"Inter","Segoe UI",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--fb);-webkit-font-smoothing:antialiased;min-height:100vh;
+  background-image:radial-gradient(700px 420px at 50% -120px,rgba(34,197,94,.22),transparent 70%)}
+a{color:inherit}
+.w{max-width:460px;margin:0 auto;padding:22px 18px 40px}
+.top{display:flex;align-items:center;justify-content:center;gap:10px;margin:6px 0 22px}
+.logo{font:900 24px var(--fd);letter-spacing:-.02em}.logo b{color:var(--g2)}
+.pill{font:800 10.5px var(--fb);letter-spacing:.14em;color:#03120A;background:var(--g2);border-radius:999px;padding:4px 9px}
+.card{position:relative;border-radius:26px;padding:26px 22px 22px;background:linear-gradient(160deg,#0E1626,#080C15);border:1px solid var(--line2);overflow:hidden;
+  box-shadow:0 30px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.02) inset}
+.card::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.018) 0 2px,transparent 2px 12px);pointer-events:none}
+.card.ok{border-color:rgba(74,222,128,.45);box-shadow:0 30px 80px -30px rgba(0,0,0,.9),0 0 60px -20px rgba(34,197,94,.45)}
+.card.no{border-color:rgba(248,113,113,.5)}
+.status{display:flex;align-items:center;justify-content:center;gap:8px;font:800 13px var(--fd);letter-spacing:.12em;text-transform:uppercase;border-radius:14px;padding:11px;margin-bottom:22px}
+.ok .status{background:rgba(34,197,94,.14);color:var(--g2);border:1px solid rgba(74,222,128,.35)}
+.no .status{background:rgba(248,113,113,.12);color:var(--r);border:1px solid rgba(248,113,113,.4)}
+.status svg{width:20px;height:20px}
+.ph{width:132px;height:132px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;font:900 44px var(--fd);color:#03120A;
+  background:linear-gradient(135deg,var(--g3),var(--g));border:4px solid rgba(74,222,128,.55);overflow:hidden;position:relative}
+.no .ph{background:#1A2233;color:var(--mut);border-color:rgba(248,113,113,.4)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;right:calc(50% - 74px);top:118px;width:38px;height:38px;border-radius:50%;background:var(--g);display:grid;place-items:center;border:4px solid #0B111D}
+.seal svg{width:18px;height:18px;color:#03120A}
+h1{font:800 25px/1.2 var(--fd);text-align:center;letter-spacing:-.01em}
+.role{text-align:center;color:var(--g2);font-weight:700;font-size:14.5px;margin-top:6px}
+.no .role{color:var(--r)}
+.city{text-align:center;color:var(--soft);font-size:14.5px;margin-top:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 6px}
+.grid div{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:11px 12px}
+.grid small{display:block;font:700 10.5px var(--fb);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.grid b{font:800 15.5px var(--fd);letter-spacing:.02em}
+.grid .full{grid-column:1/-1}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:15px;padding:16px;font:800 15px var(--fd);text-decoration:none;cursor:pointer;margin-top:12px}
+.btn svg{width:20px;height:20px}
+.wa{background:linear-gradient(180deg,#34DE74,#16A34A);color:#03120A;box-shadow:0 12px 34px -8px rgba(34,197,94,.6)}
+.sec{background:rgba(255,255,255,.05);color:var(--fg);border:1px solid var(--line2)}
+.when{text-align:center;color:var(--mut);font-size:12.5px;margin-top:16px}
+.msg{text-align:center;color:var(--soft);font-size:15px;margin-top:14px}
+.info{margin-top:22px;border:1px solid var(--line);border-radius:18px;padding:18px;background:rgba(255,255,255,.02);font-size:14px;color:var(--soft)}
+.info h2{font:800 15px var(--fd);color:var(--fg);margin-bottom:8px}
+.info ul{list-style:none;display:grid;gap:7px;margin-top:6px}
+.info li{display:flex;gap:9px}.info li::before{content:"✓";color:var(--g2);font-weight:800}
+form{display:flex;gap:8px;margin-top:12px}
+input{flex:1;min-width:0;background:#0B111D;border:1px solid var(--line2);border-radius:12px;color:var(--fg);padding:12px 13px;font:600 15px var(--fb);text-transform:uppercase}
+form button{background:var(--g2);color:#03120A;border:0;border-radius:12px;padding:0 16px;font:800 14px var(--fd);cursor:pointer}
+.load{height:420px;display:grid;place-items:center;color:var(--mut)}
+.spin{width:34px;height:34px;border-radius:50%;border:3px solid var(--line2);border-top-color:var(--g2);animation:sp 1s linear infinite;margin:0 auto 12px}
+@keyframes sp{to{transform:rotate(360deg)}}
+foot,footer{display:block;text-align:center;color:var(--mut);font-size:12px;margin-top:24px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="top"><span class="logo">24<b>AGÁ</b></span><span class="pill">PARTNERS</span></div>
+  <div id="app"><div class="load"><div><div class="spin"></div>Verificando credencial…</div></div></div>
+  <div class="info">
+    <h2>Conferir outro representante</h2>
+    Digite o nº de registro que aparece na credencial.
+    <form id="f"><input id="c" maxlength="40" placeholder="Ex.: ANA123" autocomplete="off" autocapitalize="characters" aria-label="Número de registro"><button>Verificar</button></form>
+  </div>
+  <div class="info">
+    <h2>O que é um representante autorizado?</h2>
+    É um profissional credenciado pelo programa 24AGÁ Partners para apresentar e vender a inteligência artificial de atendimento da 24AGÁ para empresas.
+    <ul><li>Esta página é a única forma oficial de conferir uma credencial.</li><li>Confira se o endereço no navegador começa com <b>24aga.com.br</b>.</li><li>Em caso de dúvida, fale com a 24AGÁ pelo WhatsApp (66) 99908-7424.</li></ul>
+  </div>
+  <footer>24AGÁ · ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99<br><a href="https://24aga.com.br/">24aga.com.br</a> · <a href="/privacidade.html">Privacidade</a></footer>
+</div>
+<script>
+(function () {
+  'use strict';
+  var SB = 'https://eqfrpmahzvrzzjrcsvbk.supabase.co', KEY = 'sb_publishable_8sDRdldsSdIWFkdzFy0CLw_gkyqv594';
+  var app = document.getElementById('app');
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function dt(s) { try { return new Date(s).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'America/Sao_Paulo' }); } catch (e) { return '-'; } }
+  function agora() { return new Date().toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'America/Sao_Paulo' }); }
+  function ini(n) { var p = String(n || '').trim().split(/\s+/); return ((p[0] || '')[0] || '') + ((p.length > 1 ? p[p.length - 1][0] : '') || ''); }
+  var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+  var XIS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  var WA = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>';
+
+  function codeFromUrl() {
+    var q = location.search.replace(/^\?/, ''), m = q.match(/(?:^|&)c=([^&]*)/);
+    var c = m ? m[1] : (q.indexOf('=') < 0 ? q : '');
+    try { c = decodeURIComponent(c); } catch (e) {}
+    return c.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40).toUpperCase();
+  }
+  function semCodigo() {
+    app.innerHTML = '<div class="card"><div class="status" style="background:rgba(255,255,255,.05);color:var(--soft);border:1px solid var(--line2)">Verificação de credencial</div><p class="msg">Aponte a câmera para o QR Code da credencial do representante, ou digite o nº de registro logo abaixo.</p></div>';
+  }
+  function naoAchou(code) {
+    app.innerHTML = '<div class="card no"><div class="status">' + XIS + 'Credencial não encontrada</div><p class="msg">Não existe representante 24AGÁ com o registro <b>' + esc(code) + '</b>. Confira o número ou fale com a 24AGÁ antes de fechar qualquer negócio.</p>' +
+      '<a class="btn sec" href="https://wa.me/5566999087424?text=' + encodeURIComponent('Olá! Quero confirmar se o registro ' + code + ' é de um representante da 24AGÁ.') + '" target="_blank" rel="noopener">Falar com a 24AGÁ</a><p class="when">Consultado em ' + agora() + '</p></div>';
+  }
+  function mostra(d) {
+    var ok = !!d.ativo, nome = d.nome || 'Representante', pn = nome.split(/\s+/)[0];
+    var foto = d.foto && /^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(d.foto) ? '<img alt="Foto de ' + esc(nome) + '" src="' + d.foto + '">' : esc(ini(nome).toUpperCase());
+    var h = '<div class="card ' + (ok ? 'ok' : 'no') + '">' +
+      '<div class="status">' + (ok ? CHECK + 'Representante autorizado' : XIS + 'Não autorizado') + '</div>' +
+      '<div class="ph">' + foto + '</div>' + (ok ? '<span class="seal">' + CHECK + '</span>' : '') +
+      '<h1>' + esc(nome) + '</h1>' +
+      '<div class="role">' + (ok ? 'Representante Autorizado 24AGÁ Partners' : 'Credencial inativa ou vencida') + '</div>' +
+      (d.cidade ? '<div class="city">' + esc(d.cidade) + '</div>' : '') +
+      '<div class="grid"><div><small>Nº de registro</small><b>' + esc(d.registro) + '</b></div><div><small>Situação</small><b style="color:' + (ok ? 'var(--g2)' : 'var(--r)') + '">' + (ok ? 'ATIVA' : 'INATIVA') + '</b></div>' +
+      '<div><small>Representante desde</small><b>' + dt(d.desde) + '</b></div><div><small>' + (ok ? 'Válida até' : 'Validade') + '</small><b>' + dt(d.validade) + '</b></div>' +
+      (ok ? '<div class="full"><small>Pode atuar em</small><b>Todo o Brasil</b></div>' : '') + '</div>';
+    if (ok) {
+      if (d.wa) h += '<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/' + esc(String(d.wa).replace(/\D/g, '')) + '?text=' + encodeURIComponent('Olá, ' + pn + '! Vi sua credencial de representante 24AGÁ e quero conhecer a inteligência artificial para a minha empresa.') + '">' + WA + 'Falar com ' + esc(pn) + ' no WhatsApp</a>';
+      h += '<a class="btn sec" href="https://24aga.com.br/nova/?parceiro=' + encodeURIComponent(d.registro) + '">Conhecer a inteligência artificial da 24AGÁ</a>';
+    } else {
+      h += '<p class="msg">Esta pessoa não está autorizada a representar a 24AGÁ no momento. Não feche negócio sem falar com a 24AGÁ.</p><a class="btn sec" href="https://wa.me/5566999087424?text=' + encodeURIComponent('Olá! Consultei a credencial ' + d.registro + ' e ela aparece como inativa.') + '" target="_blank" rel="noopener">Falar com a 24AGÁ</a>';
+    }
+    h += '<p class="when">Consultado em ' + agora() + ' (horário de Brasília)</p></div>';
+    app.innerHTML = h;
+    document.title = (ok ? '✓ ' : '') + nome + ' · ' + (ok ? 'Representante autorizado 24AGÁ' : 'Credencial inativa');
+  }
+  function verifica(code) {
+    if (!code) return semCodigo();
+    app.innerHTML = '<div class="load"><div><div class="spin"></div>Verificando credencial…</div></div>';
+    fetch(SB + '/rest/v1/rpc/partner_verify', { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_code: code }) })
+      .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+      .then(function (d) { if (d && d.ok) mostra(d); else naoAchou(code); })
+      .catch(function () { app.innerHTML = '<div class="card"><p class="msg">Não foi possível verificar agora. Confira sua internet e tente de novo.</p><button class="btn sec" onclick="location.reload()">Tentar de novo</button></div>'; });
+  }
+  document.getElementById('f').addEventListener('submit', function (e) {
+    e.preventDefault(); var c = document.getElementById('c').value.replace(/[^A-Za-z0-9_-]/g, '').toUpperCase();
+    if (!c) return; history.replaceState(null, '', '/r/?' + c); scrollTo(0, 0); verifica(c);
+  });
+  verifica(codeFromUrl());
+})();
+</script>
+</body>
+</html>
