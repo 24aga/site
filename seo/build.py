@@ -85,7 +85,7 @@ Fatos principais:
 - Agenda na agenda real do negócio, sem conflito, com aprovação da equipe em um toque.
 - Confirmação, lembretes, lista de espera, follow-up automático, Pix na conversa, entende áudio.
 - App para celular e computador com conversas, agenda, funil de clientes e relatórios em reais.
-- Preços: plano anual de R$ 197 por ano (implementação com a equipe opcional, R$ 197 uma vez); restaurantes com cardápio grátis e planos a partir de R$ 97/mês. Sem comissão por venda ou pedido. Teste grátis sem cartão (100 mensagens).
+- Preços: plano anual de R$ 197,99 por ano (implementação com a equipe opcional, R$ 197 uma vez); restaurantes com cardápio grátis e planos a partir de R$ 97/mês. Sem comissão por venda ou pedido. Teste grátis sem cartão (100 mensagens).
 - Empresa: ROITY BUSINESS SOLUTIONS LTDA, CNPJ 53.472.596/0001-99. Contato: WhatsApp +55 66 99908-7424.
 
 ## Páginas principais

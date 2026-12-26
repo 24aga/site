@@ -37,7 +37,7 @@
   setTimeout(function () { send('PageView', 'pv:' + vid + ':' + Date.now().toString(36)); }, 700);
 
   // ViewContent: viu a oferta (preço, compra ou demonstração) ou ficou 20 s na página
-  function vc() { once('vc', function () { send('ViewContent', 'vc:' + vid + ':' + Date.now().toString(36), { content_name: '24AGÁ plano anual', content_category: 'oferta', value: 197, currency: 'BRL' }); }); }
+  function vc() { once('vc', function () { send('ViewContent', 'vc:' + vid + ':' + Date.now().toString(36), { content_name: '24AGÁ plano anual', content_category: 'oferta', value: 197.99, currency: 'BRL' }); }); }
   setTimeout(vc, 20000);
   addEventListener('scroll', function () { ['precos', 'comprar', 'painel', 'followup', 'tudo'].forEach(function (id) { var el = document.getElementById(id); if (!el) return; var r = el.getBoundingClientRect(); if (r.top < innerHeight * .6 && r.bottom > 0) vc(); }); }, { passive: true });
 
@@ -58,7 +58,7 @@
   document.addEventListener('focusout', function (e) {
     if (!e.target || !e.target.closest || !e.target.closest('form#f')) return;
     var w = val('whatsapp').replace(/\D/g, ''); if (val('nome').length < 2 || w.length < 10) return;
-    once('lead', function () { send('Lead', 'lead:' + vid, { content_name: '24AGÁ plano anual', currency: 'BRL', value: 197 }, { lead: { nome: val('nome'), whatsapp: val('whatsapp'), email: val('email'), empresa: val('empresa'), segmento: val('segmento'), cidade: val('cidade') } }); });
+    once('lead', function () { send('Lead', 'lead:' + vid, { content_name: '24AGÁ plano anual', currency: 'BRL', value: 197.99 }, { lead: { nome: val('nome'), whatsapp: val('whatsapp'), email: val('email'), empresa: val('empresa'), segmento: val('segmento'), cidade: val('cidade') } }); });
   }, true);
 
   // InitiateCheckout: a página de compra chama com24.checkoutId() antes de pedir o link e com24.checkout() depois.
