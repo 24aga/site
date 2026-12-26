@@ -41,7 +41,7 @@ a{color:inherit}
 .hero::before{content:"";position:absolute;width:900px;height:900px;left:50%;top:-420px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(34,197,94,.22),rgba(34,197,94,.06) 55%,transparent 72%);pointer-events:none}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 70%);pointer-events:none}
 .hero .w{position:relative;z-index:1}
-.hgrid{display:grid;gap:44px;align-items:center}
+.hgrid{display:grid;gap:44px;align-items:center}.hgrid>*{min-width:0}
 @media(min-width:980px){.hgrid{grid-template-columns:1.35fr .8fr}.hero{padding:72px 0 50px}}
 .tag{display:inline-flex;align-items:center;gap:9px;font:700 12px var(--fb);letter-spacing:.11em;text-transform:uppercase;color:var(--g3);border:1px solid rgba(74,222,128,.3);background:rgba(34,197,94,.08);padding:8px 14px;border-radius:999px}
 .dot{width:8px;height:8px;border-radius:50%;background:#EF4444;box-shadow:0 0 0 0 rgba(239,68,68,.7);animation:pulse 1.6s infinite;flex:none}
@@ -52,7 +52,7 @@ h1{font:900 clamp(32px,5.6vw,54px)/1.04 var(--fd);letter-spacing:-.03em;margin:2
 .who{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 18px}.who span{font:700 11.5px var(--fb);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-right:4px}.who i{font-style:normal;font-weight:600;font-size:14px;color:var(--fg);border:1px solid var(--line2);background:var(--card);border-radius:999px;padding:6px 13px}
 @media(max-width:620px){.sub2{display:none}.who{margin-bottom:22px}.who span{width:100%}.who i{font-size:13px;padding:5px 11px}.sub{margin-bottom:14px}.trust{font-size:13px}}.sub2 b{color:var(--soft);font-weight:600}
 .btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;text-decoration:none;font:800 clamp(15px,1.8vw,17px)/1.2 var(--fd);letter-spacing:.02em;text-transform:uppercase;
-  background:linear-gradient(180deg,#34DE74,#16A34A);color:#03120A;padding:20px 30px;border-radius:16px;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 14px 40px -6px rgba(34,197,94,.55);transition:transform .15s,box-shadow .2s;max-width:100%;overflow:hidden}
+  background:linear-gradient(180deg,#34DE74,#16A34A);color:#03120A;padding:20px 30px;border-radius:16px;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 14px 40px -6px rgba(34,197,94,.55);transition:transform .15s,box-shadow .2s;max-width:100%;overflow:hidden;white-space:nowrap}
 .btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.6s infinite}
 @keyframes shine{0%,60%{left:-60%}100%{left:130%}}
 .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 20px 50px -6px rgba(34,197,94,.7)}
@@ -60,11 +60,14 @@ h1{font:900 clamp(32px,5.6vw,54px)/1.04 var(--fd);letter-spacing:-.03em;margin:2
 .btn[aria-disabled="true"]{background:#1A2233;color:var(--mut);box-shadow:none;cursor:default}.btn[aria-disabled="true"]::after{display:none}
 .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:var(--mut)}
 .trust span{display:inline-flex;align-items:center;gap:7px}.trust svg{width:16px;height:16px;color:var(--g2)}
-.cdw{margin-top:30px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cdw{margin-top:30px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+@media(max-width:620px){.hgrid>div:first-child .btn{width:100%}.cdw{align-items:stretch}}
+.tag{white-space:nowrap;max-width:100%}@media(max-width:620px){.tag .lg{display:none}.tag{font-size:12.5px;padding:9px 14px}}
+@media(max-width:620px){.cd{width:100%;display:grid!important;grid-template-columns:repeat(4,1fr);gap:8px}.cd div{min-width:0!important;padding:12px 4px!important}.cd b{font-size:30px!important}.hgrid>div:first-child .btn{padding:18px 14px;font-size:16px}}
 .cdl{font:700 12px var(--fb);color:var(--mut);letter-spacing:.12em;text-transform:uppercase}
 .cd{display:flex;gap:8px}
-.cd div{min-width:66px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line2);border-radius:14px;padding:10px 8px}
-.cd b{display:block;font:800 26px/1 var(--fd);font-variant-numeric:tabular-nums}
+.cd div{min-width:84px;text-align:center;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(74,222,128,.25);border-radius:16px;padding:14px 10px;box-shadow:0 10px 30px -12px rgba(34,197,94,.35)}
+.cd b{display:block;font:800 36px/1 var(--fd);margin-bottom:4px;font-variant-numeric:tabular-nums}
 .cd span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
 .live{display:none;margin-top:24px;font:700 15px var(--fb);color:#03120A;background:var(--g2);border-radius:12px;padding:12px 18px;max-width:520px}
 .closed{display:none;max-width:620px;margin-top:20px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--soft)}
@@ -231,12 +234,12 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
 <div class="hero"><div class="w">
   <div class="hgrid">
   <div>
-    <span class="tag"><span class="dot"></span>Aula ao vivo e gratuita · 04/01 · 19h30 (Brasília)</span>
+    <span class="tag"><span class="dot"></span>Aula ao vivo<span class="lg"> e gratuita</span> · 04/01 · 19h30<span class="lg"> (Brasília)</span></span>
     <h1>Cansou de tentar ganhar dinheiro e <span class="g-txt">continuar no mesmo lugar?</span></h1>
     <p class="sub">Se você se comunica bem e gosta de vender, seja <b>representante autorizado da 24AGÁ</b> e construa o seu próprio negócio com inteligência artificial. Potencial de <b>R$&nbsp;6&nbsp;mil a R$&nbsp;10&nbsp;mil por mês</b>, e sem teto.</p>
     <div class="who"><span>Para quem é</span><i>Vendedores</i><i>Quem já tentou o digital</i><i>Quem quer o próprio negócio</i></div>
     <p class="sub2">Você aprende tudo lá dentro: vendas, abordagem, tráfego pago e como criar seus anúncios. <b>Dia 4 de janeiro, às 19h30, eu mostro o caminho completo, ao vivo.</b></p>
-    <a class="btn" href="#" data-grupo data-local="hero"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>Quero conhecer essa oportunidade</a>
+    <a class="btn" href="#" data-grupo data-local="hero"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>Quero entrar no grupo</a>
     <div class="trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>100% gratuito</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Online e ao vivo</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12l5 5L20 7"/></svg>Link enviado no grupo oficial</span></div>
     <div class="closed">As inscrições para esta aula foram encerradas. Fique de olho nos próximos anúncios da 24AGÁ.</div>
     <div class="cdw"><span class="cdl">A aula começa em</span><div class="cd" data-cd><div><b data-d>--</b><span>dias</span></div><div><b data-h>--</b><span>horas</span></div><div><b data-m>--</b><span>min</span></div><div><b data-s>--</b><span>seg</span></div></div></div>
@@ -288,8 +291,8 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
   <h2 class="rv">Toda empresa que atende pelo WhatsApp está perdendo cliente. <span class="g-txt">E você pode resolver isso.</span></h2>
   <p class="lead rv">Clínicas, restaurantes, lojas, academias, salões e muitos outros estabelecimentos perdem vendas todos os dias porque demoram para responder. A inteligência artificial resolve esse problema, e o empresário precisa de alguém que leve essa solução até ele.</p>
   <div class="vs">
-    <div class="no rv"><h3>Sem atendimento automático</h3><ul><li>Cliente manda mensagem à noite e ninguém responde</li><li>No fim de semana, o WhatsApp fica parado</li><li>A equipe se enrola com dezenas de conversas</li><li>O cliente desiste e compra do concorrente</li></ul></div>
-    <div class="yes rv"><h3>Com a inteligência artificial da 24AGÁ</h3><ul><li>Responde na hora, 24 horas por dia</li><li>Tira dúvidas, passa valores e agenda horários</li><li>Atende várias pessoas ao mesmo tempo</li><li>A empresa vende mais sem contratar ninguém</li></ul></div>
+    <div class="no rv"><h3>Sem atendimento automático</h3><ul><li>Cliente manda mensagem à noite e ninguém responde</li><li>No fim de semana, o WhatsApp fica parado</li><li>A equipe se enrola com dezenas de conversas</li><li>Ninguém volta a falar com quem pediu orçamento</li><li>Proposta e cobrança feitas na mão, uma por uma</li><li>Agenda bagunçada e horários perdidos</li><li>O cliente desiste e compra do concorrente</li></ul></div>
+    <div class="yes rv"><h3>Com a inteligência artificial da 24AGÁ</h3><ul><li>Responde na hora, 24 horas por dia, 7 dias por semana</li><li>Tira dúvidas e passa valores</li><li>Atende várias pessoas ao mesmo tempo</li><li>Faz follow-up e volta a falar com quem não fechou</li><li>Envia propostas e faz o recebimento dos pagamentos</li><li>Agendamento automático de horários</li><li>A empresa vende mais sem contratar ninguém</li></ul></div>
   </div>
 </div></section>
 
@@ -318,16 +321,18 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
   <div class="sim">
     <div class="simbox rv">
       <label for="qt">Empresas atendidas no mês <b id="qtv">10 clientes</b></label>
-      <input type="range" id="qt" min="1" max="20" value="10">
-      <div class="simres"><small>Faturamento bruto estimado no mês</small><div class="v g-txt" id="tot">R$ 8.970</div><p id="simc">10 × R$&nbsp;897 por implementação</p></div>
+      <input type="range" id="qt" min="1" max="50" value="10">
+      <div class="simres"><small>Faturamento estimado no mês</small><div class="v g-txt" id="tot">R$ 8.970</div><p id="simc">10 × R$&nbsp;897 por implementação</p></div>
     </div>
     <div class="tiers rv">
       <button class="tier" type="button" data-q="7"><span>7 clientes no mês</span><b>R$ 6.279</b></button>
       <button class="tier on" type="button" data-q="10"><span>10 clientes no mês</span><b>R$ 8.970</b></button>
       <button class="tier" type="button" data-q="12"><span>12 clientes no mês</span><b>R$ 10.764</b></button>
+      <button class="tier" type="button" data-q="20"><span>20 clientes no mês</span><b>R$ 17.940</b></button>
+      <button class="tier" type="button" data-q="50"><span>50 clientes no mês</span><b>R$ 44.850</b></button>
     </div>
   </div>
-  <p class="warn rv"><b>Importante:</b> são simulações de faturamento bruto, antes de despesas e impostos, sem garantia de resultados. O resultado depende do seu trabalho, da sua dedicação e do mercado da sua região. O valor da implementação é uma referência e pode ser negociado com cada cliente.</p>
+  <p class="warn rv"><b>Importante:</b> o resultado depende do seu trabalho, da sua dedicação e do mercado da sua região. O valor da implementação é uma referência, e quem negocia com cada cliente é você, representante 24AGÁ Partners.</p>
 </div></section>
 
 <section><div class="w">
@@ -352,7 +357,7 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="M17 10l5-3v10l-5-3"/></svg>Online, ao vivo</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8.5 8.5 0 01-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1121 12z"/></svg>Link enviado no grupo do WhatsApp</li>
       </ul>
-      <a class="btn" href="#" data-grupo data-local="ingresso">Garantir meu lugar no grupo</a>
+      <a class="btn" href="#" data-grupo data-local="ingresso">Entrar no grupo</a>
     </div>
     <div>
       <span class="eye rv">O que será apresentado na aula</span>
@@ -374,7 +379,7 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
   <span class="eye rv">A decisão é sua</span>
   <h2 class="rv">Daqui a um ano, você pode estar no mesmo lugar. <span class="g-txt">Ou pode começar agora.</span></h2>
   <p class="lead rv">A aula é gratuita. O único passo de hoje é entrar no grupo oficial e receber o link da transmissão.</p>
-  <a class="btn rv" href="#" data-grupo data-local="final"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>Quero conhecer essa oportunidade</a>
+  <a class="btn rv" href="#" data-grupo data-local="final"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.2.5.2.6.4.1.1.1.7-.1 1.3z"/></svg>Quero entrar no grupo</a>
   <div class="cdw rv" style="margin-top:26px"><span class="cdl">Começa em</span><div class="cd" data-cd><div><b data-d>--</b><span>dias</span></div><div><b data-h>--</b><span>horas</span></div><div><b data-m>--</b><span>min</span></div><div><b data-s>--</b><span>seg</span></div></div></div>
   <div class="live" data-live style="margin-left:auto;margin-right:auto"></div>
   <div class="faq">
@@ -390,11 +395,11 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
 
 <footer><div class="w">
   <div><b style="color:var(--fg)">24AGÁ Partners</b> · programa de representantes da 24AGÁ.</div>
-  <div>Os valores mostrados nesta página são simulações de faturamento bruto e não representam promessa ou garantia de ganhos.</div>
+  <div>Os valores mostrados nesta página são simulações e dependem do trabalho de cada representante.</div>
   <div>ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · <a href="/privacidade.html">Privacidade</a></div>
 </div></footer>
 
-<div class="bar" id="bar"><a class="btn" href="#" data-grupo data-local="barra">Entrar no grupo da aula</a></div>
+<div class="bar" id="bar"><a class="btn" href="#" data-grupo data-local="barra">Entrar no grupo</a></div>
 
 <script>
 (function () {
@@ -471,11 +476,11 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
   tick(); setInterval(tick, 1000);
   paint();
 
-  // simulador (faturamento bruto, sem garantia)
+  // simulador (estimativa)
   var qt = document.getElementById('qt'), V = 897;
   function sim(n) {
-    n = Math.max(1, Math.min(20, Number(n) || 1)); qt.value = n;
-    qt.style.setProperty('--p', ((n - 1) / 19 * 100) + '%');
+    n = Math.max(1, Math.min(50, Number(n) || 1)); qt.value = n;
+    qt.style.setProperty('--p', ((n - 1) / 49 * 100) + '%');
     document.getElementById('qtv').textContent = n + (n === 1 ? ' cliente' : ' clientes');
     document.getElementById('tot').textContent = (n * V).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
     document.getElementById('simc').textContent = n + ' × R$ 897 por implementação';
