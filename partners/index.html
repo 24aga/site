@@ -404,7 +404,7 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
 <script>
 (function () {
   var SB = 'https://eqfrpmahzvrzzjrcsvbk.supabase.co', KEY = 'sb_publishable_8sDRdldsSdIWFkdzFy0CLw_gkyqv594';
-  var API = SB + '/functions/v1/api/lancamento-evento', PIXEL = '1773671088100425';
+  var API = SB + '/functions/v1/api/lancamento-evento', PIXEL = '1230007682789111';
   var cfg = { grupo_link: '', aula_em: '2027-01-04T19:30:00-03:00', aberto: true };
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   function rnd(n) { var a = 'abcdefghijklmnopqrstuvwxyz0123456789', s = '', c = window.crypto && crypto.getRandomValues ? crypto.getRandomValues(new Uint8Array(n)) : null; for (var i = 0; i < n; i++) s += a[(c ? c[i] : Math.floor(Math.random() * 256)) % a.length]; return s; }
@@ -419,11 +419,12 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
   var orig = saved.at && Date.now() - saved.at < 30 * 864e5 ? saved : { utm: utm, fbclid: fbclid, ref: document.referrer.slice(0, 300) };
   var fbc = ck('_fbc') || (orig.fbclid ? 'fb.1.' + Date.now() + '.' + orig.fbclid : '');
 
-  // Meta Pixel (respeita quem recusou cookies)
+  // Meta Pixel dos representantes (24AGÁ Partners), separado do pixel de clientes. Respeita quem recusou cookies.
   var semCookies = ls('24h.cookies') === 'nao';
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   if (semCookies) fbq('consent', 'revoke');
   fbq('init', PIXEL); fbq('track', 'PageView');
+  fbq('track', 'ViewContent', { content_name: 'Aula Partners 04/01', content_category: 'partners' });
 
   function ev(nome, id) {
     var body = JSON.stringify({ v: vid, nome: nome, id: id || '', pagina: location.pathname, utm: orig.utm || {}, fbclid: orig.fbclid || '', fbc: fbc, fbp: ck('_fbp'), ref: orig.ref || '' });
@@ -456,7 +457,7 @@ footer .w{display:grid;gap:8px}footer a{color:var(--soft)}
     if (!okLink(cfg.grupo_link)) return;
     var id = 'pg_' + vid + '_' + Date.now().toString(36);
     ev('clique_grupo', id);
-    try { fbq('trackCustom', 'PartnersCliqueGrupo', { local: a.getAttribute('data-local') || '' }, { eventID: id }); } catch (x) {}
+    try { fbq('trackCustom', 'WhatsAppGroupClick', { local: a.getAttribute('data-local') || '' }, { eventID: id }); } catch (x) {}
     setTimeout(function () { location.href = cfg.grupo_link; }, 180);
   });
 
