@@ -165,7 +165,7 @@ function toast(text) {
 /* ---------- Navegação ---------- */
 const HASH_TO = { site:['pitch'], proposta:['pitch'], planos:['pitch','planos'], investimento:['pitch','planos'], contato:['pitch','contato'], demonstracao:['demo','visao'] };
 Object.keys(ROUTES).forEach(r => { if (!HASH_TO[r]) HASH_TO[r] = ['demo', r]; });
-function setHash(h) { try { history.replaceState(null, '', '#' + h); } catch (e) {} }
+function setHash(h) { try { history.replaceState(null, '', location.pathname + location.search + '#' + h); } catch (e) {} }
 function goTo(route, sel) {
   if (route === 'pitch') { UI.mode = 'pitch'; render(); window.scrollTo(0,0); setHash('site'); return; }
   if (UI.mode !== 'demo') UI.mode = 'demo';

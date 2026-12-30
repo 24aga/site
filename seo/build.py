@@ -21,7 +21,7 @@ for p, t in pages.items(): write(p, t)
 SOFT = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "24AGÁ", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, iOS",
         "description": "Atendente com inteligência artificial no WhatsApp que responde, agenda e vende 24 horas para clínicas, empresas e restaurantes.",
         "offers": {"@type": "AggregateOffer", "priceCurrency": "BRL", "lowPrice": "0", "highPrice": "497", "offerCount": "6"}, "url": SITE}
-HAND = {'index.html': ('Clínicas', '/'), 'business/index.html': ('Empresas', '/business/'), 'food/index.html': ('Restaurantes', '/food/'), 'salao/index.html': ('Salões', '/salao/'),
+HAND = {'index.html': ('Início', '/'), 'clinicas/index.html': ('Clínicas', '/clinicas/'), 'business/index.html': ('Empresas', '/business/'), 'food/index.html': ('Restaurantes', '/food/'), 'salao/index.html': ('Salões', '/salao/'),
         'escritorio/index.html': ('Escritórios', '/escritorio/'), 'imobiliaria/index.html': ('Imobiliárias', '/imobiliaria/'), 'petshop/index.html': ('Pet shops', '/petshop/'), 'links/index.html': ('Links', '/links/')}
 for f, (nm, u) in HAND.items():
     fp = os.path.join(ROOT, f); s = open(fp, encoding='utf-8').read()
@@ -89,7 +89,8 @@ Fatos principais:
 - Empresa: ROITY BUSINESS SOLUTIONS LTDA, CNPJ 53.472.596/0001-99. Contato: WhatsApp +55 66 99908-7424.
 
 ## Páginas principais
-- [Clínicas e consultórios]({SITE}/): atendente com IA para clínicas, odontologia, estética, médicos e bem-estar.
+- [Página principal]({SITE}/): atendente com IA no WhatsApp para qualquer empresa.
+- [Clínicas e consultórios]({SITE}/clinicas/): atendente com IA para clínicas, odontologia, estética, médicos e bem-estar.
 - [Empresas e lojas]({SITE}/business/): atendente que vende, com catálogo e Pix no WhatsApp.
 - [Restaurantes · 24AGÁ Food]({SITE}/food/): cardápio digital grátis, pedidos no WhatsApp sem comissão.
 - [Salões]({SITE}/salao/), [Escritórios]({SITE}/escritorio/), [Imobiliárias]({SITE}/imobiliaria/), [Pet shops]({SITE}/petshop/)

@@ -12,7 +12,8 @@ Fatos principais:
 - Empresa: ROITY BUSINESS SOLUTIONS LTDA, CNPJ 53.472.596/0001-99. Contato: WhatsApp +55 66 99908-7424.
 
 ## Páginas principais
-- [Clínicas e consultórios](https://24aga.com.br/): atendente com IA para clínicas, odontologia, estética, médicos e bem-estar.
+- [Página principal](https://24aga.com.br/): atendente com IA no WhatsApp para qualquer empresa.
+- [Clínicas e consultórios](https://24aga.com.br/clinicas/): atendente com IA para clínicas, odontologia, estética, médicos e bem-estar.
 - [Empresas e lojas](https://24aga.com.br/business/): atendente que vende, com catálogo e Pix no WhatsApp.
 - [Restaurantes · 24AGÁ Food](https://24aga.com.br/food/): cardápio digital grátis, pedidos no WhatsApp sem comissão.
 - [Salões](https://24aga.com.br/salao/), [Escritórios](https://24aga.com.br/escritorio/), [Imobiliárias](https://24aga.com.br/imobiliaria/), [Pet shops](https://24aga.com.br/petshop/)
