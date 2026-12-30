@@ -13,24 +13,31 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;600;700&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:#fff;color:#111;font:18px/1.5 Inter,system-ui,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-main{flex:1;width:100%;max-width:440px;margin:0 auto;padding:32px 24px;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.logo{font:900 22px/1 Montserrat,sans-serif;margin-bottom:36px}
-h1{font:800 32px/1.18 Montserrat,sans-serif;letter-spacing:-.02em}
-.d{margin:16px 0 32px;color:#444}
-.btn{display:block;background:#15803D;color:#fff;font:700 19px/1.2 Inter,system-ui,sans-serif;text-decoration:none;border-radius:14px;padding:21px 14px}
-.btn:focus-visible{outline:3px solid #111;outline-offset:3px}.btn[aria-disabled=true]{background:#ddd;color:#666}
-footer{max-width:440px;margin:0 auto;padding:12px 24px 96px;font-size:12px;line-height:1.5;color:#767676;text-align:center}footer a{color:inherit}
-#ck24{background:#fff!important;color:#555!important;border-color:#e2e2e2!important;box-shadow:none!important;font-size:13px!important;padding:10px 12px!important}
-#ck24 a{color:#555!important}#ck24 button{background:#fff!important;color:#333!important;border:1px solid #ccc!important;font-size:13px!important;padding:8px 12px!important}
+body{background:#fff;color:#111B21;font:17px/1.45 Inter,system-ui,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:440px;margin:0 auto;padding:28px 22px 16px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.foto{width:148px;height:148px;border-radius:50%;display:block;margin:0 auto 18px;box-shadow:0 0 0 1px #f0ece4}
+h1{font:600 26px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.01em}
+.tipo{font-size:18px;margin-top:4px}
+.aula{margin:24px 0 26px}
+.aula b{display:block;font:700 18px/1.35 Inter,system-ui,sans-serif;margin-bottom:4px}.aula span{color:#54656F}
+.btn{display:flex;align-items:center;justify-content:center;gap:11px;background:#25D366;color:#111B21;border:1px solid #111B21;font:600 19px/1.2 Inter,system-ui,sans-serif;text-decoration:none;border-radius:99px;padding:20px 16px}
+.btn svg{width:25px;height:25px;flex:none}
+.btn:focus-visible{outline:3px solid #111;outline-offset:3px}.btn[aria-disabled=true]{background:#ddd;color:#666;box-shadow:none}
+.nota{margin-top:13px;font-size:14.5px;color:#667781}
+footer{max-width:440px;margin:0 auto;padding:10px 24px 104px;font-size:12px;line-height:1.5;color:#767676;text-align:center}footer a{color:inherit}
+#ck24{background:#fff!important;color:#555!important;border-color:#e2e2e2!important;box-shadow:none!important;font-size:13px!important;padding:8px 12px!important;flex-wrap:nowrap!important}
+#ck24 span{flex:1 1 auto!important}
+#ck24 a{color:#555!important}#ck24 button{background:#fff!important;color:#333!important;border:1px solid #ccc!important;font-size:13px!important;padding:8px 10px!important}
 </style>
 </head>
 <body>
 <main>
-  <div class="logo">24AGÁ</div>
-  <h1>Aula gratuita: venda tecnologia para empresas</h1>
-  <p class="d">Segunda, 04/01, às 19h30 (Brasília).<br>O link sai no grupo.</p>
-  <a class="btn" href="https://chat.whatsapp.com/Lwhti3nQZzs6epGJpgIb0g" data-grupo data-local="grupo">Entrar no grupo do WhatsApp</a>
+  <img class="foto" src="/partners/grupo/grupo.jpg" width="148" height="148" alt="24AGÁ Partners, Grupo 3">
+  <h1>24 AGÁ PARTNERS G-3</h1>
+  <p class="tipo">Convite para o grupo do WhatsApp</p>
+  <div class="aula"><b>Aula gratuita:<br>venda tecnologia para empresas</b><span>Segunda, 04/01, às 19h30 (Brasília).<br>O link sai no grupo.</span></div>
+  <a class="btn" href="https://chat.whatsapp.com/Lwhti3nQZzs6epGJpgIb0g" data-grupo data-local="grupo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>Entrar no grupo</a>
+  <p class="nota">Página da 24AGÁ. O botão abre o WhatsApp.</p>
 </main>
 <footer>Resultados variam e dependem do trabalho de cada um.<br>ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · <a href="/privacidade.html">Privacidade</a></footer>
 <script>
