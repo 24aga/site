@@ -105,7 +105,7 @@ def page(path, title, desc, h1, intro, body, crumbs=None, ld=None, meta='', og='
 <div class="nl"><a href="/blog/">Blog</a><a href="/ferramentas/">Ferramentas</a><a href="/precos/">Preços</a><a class="btn pri" href="{esc(trial(src + '-nav', seg))}">Testar grátis</a></div></div></nav>
 <header class="hd"><div class="in nr">{cr}<h1>{h1}</h1><p>{intro}</p>{f'<div class="meta">{meta}</div>' if meta else ''}</div></header>
 <main><div class="in nr">{body}</div></main>
-<footer class="ft">{foot}24AGÁ · Atendente com IA no WhatsApp · ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99<br><a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos</a></footer>
+<footer class="ft">{foot}24AGÁ · Atendente com IA no WhatsApp · ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · <a href="mailto:roity@24aga.com.br">roity@24aga.com.br</a><br><a href="/privacidade.html">Privacidade</a> · <a href="/termos.html">Termos</a></footer>
 <a class="waf" href="https://wa.me/{WA}?text={quote(wa_text(seg, path))}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">{WA_SVG}</a>
 <script>
 !function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');

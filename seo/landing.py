@@ -80,7 +80,7 @@ def page(d):
   <div class="cta-in">{cta('cta-duvidas', '🚀 Ainda com dúvida? Teste grátis, sem cartão')}{sub}</div>
   <p class="sub center" style="margin-top:20px">Leia também: {' · '.join(f'<a href="{u}">{n}</a>' for u, n in d.get('read', []))}</p></div></section>
 <section style="padding-top:0"><div class="in"><div class="final"><h2>{d['final']}</h2><p class="sub" style="color:#D5DDF0;margin:0 auto 22px">Comece o teste grátis agora. Leva 2 minutos.</p>{cta('cta-final', 'Começar teste grátis →')}</div></div></section>
-<footer>24AGÁ · Atendente com IA no WhatsApp · <a href="/links/">Outros negócios</a> · <a href="/blog/">Blog</a> · <a href="/ferramentas/">Ferramentas grátis</a> · <a href="/precos/">Preços</a><br>ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · <a href="/privacidade.html">Política de Privacidade</a> · <a href="/termos.html">Termos de Uso</a></footer>
+<footer>24AGÁ · Atendente com IA no WhatsApp · <a href="/links/">Outros negócios</a> · <a href="/blog/">Blog</a> · <a href="/ferramentas/">Ferramentas grátis</a> · <a href="/precos/">Preços</a><br>ROITY BUSINESS SOLUTIONS LTDA · CNPJ 53.472.596/0001-99 · <a href="mailto:roity@24aga.com.br">roity@24aga.com.br</a> · <a href="/privacidade.html">Política de Privacidade</a> · <a href="/termos.html">Termos de Uso</a></footer>
 <a class="trialbar" href="{T}" data-ev="cta-barra-fixa">🚀 Testar grátis no meu negócio</a>
 <a class="waf" href="https://wa.me/5566999087424?text={wa}" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" data-ev="wa-float">{SVG}</a>
 {t2}'''
