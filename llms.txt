@@ -3,7 +3,8 @@
 > 24AGÁ é uma atendente com inteligência artificial no WhatsApp, feita no Brasil, que responde clientes 24 horas, tira dúvidas, passa preços, agenda horários, confirma presença, faz follow-up e vende, avisando a equipe no celular quando precisa de uma pessoa. Atende clínicas e consultórios, salões e barbearias, escritórios de advocacia e contabilidade, imobiliárias, pet shops, empresas e lojas, e restaurantes (cardápio digital grátis, pedidos no WhatsApp sem comissão).
 
 Fatos principais:
-- Funciona no número de WhatsApp que o negócio já usa (conexão por QR Code ou API oficial da Meta).
+- Funciona no número de WhatsApp que o negócio já usa (conexão por QR Code).
+- Empresa verificada e aplicativo aprovado pela Meta para a API oficial do WhatsApp (conexão em testes finais, ainda não liberada a todos os clientes).
 - A IA usa só as informações aprovadas pelo negócio; não dá diagnóstico, parecer jurídico ou orientação veterinária, e encaminha urgências para a equipe.
 - Agenda na agenda real do negócio, sem conflito, com aprovação da equipe em um toque.
 - Confirmação, lembretes, lista de espera, follow-up automático, Pix na conversa, entende áudio.
