@@ -4,7 +4,8 @@
 
 Fatos principais:
 - Funciona no número de WhatsApp que o negócio já usa (conexão por QR Code).
-- Empresa verificada e aplicativo aprovado pela Meta para a API oficial do WhatsApp (conexão em testes finais, ainda não liberada a todos os clientes).
+- Empresa verificada e aplicativo aprovado pela Meta para a API oficial do WhatsApp (o cliente escolhe no painel entre QR Code e API oficial).
+- Integração com o Mercado Pago: a empresa conecta a própria conta, o cliente paga por link e o pagamento é confirmado sozinho. O dinheiro cai direto na conta da empresa.
 - A IA usa só as informações aprovadas pelo negócio; não dá diagnóstico, parecer jurídico ou orientação veterinária, e encaminha urgências para a equipe.
 - Agenda na agenda real do negócio, sem conflito, com aprovação da equipe em um toque.
 - Confirmação, lembretes, lista de espera, follow-up automático, Pix na conversa, entende áudio.
